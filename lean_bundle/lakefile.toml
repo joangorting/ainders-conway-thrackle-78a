@@ -1,0 +1,10 @@
+name = "thrackle29_24"
+version = "0.1.0"
+defaultTargets = ["ConwayThrackle29_24", "AuditAxioms"]
+moreLeanArgs = ["-DwarningAsError=true"]
+
+[[lean_lib]]
+name = "ConwayThrackle29_24"
+
+[[lean_lib]]
+name = "AuditAxioms"

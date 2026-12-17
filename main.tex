@@ -1,0 +1,1451 @@
+\documentclass[11pt,letterpaper]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb,booktabs}
+\usepackage{lmodern,array}
+\usepackage{microtype}
+\usepackage{xcolor}
+\definecolor{link}{RGB}{19,67,95}
+\usepackage[colorlinks=true,linkcolor=link,citecolor=link,urlcolor=link,
+  pdftitle={A 29/24 upper bound for the Conway thrackle constant and extremal discharging barriers},
+  pdfauthor={Anders Houlberg}]{hyperref}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\newcommand{\N}{\mathbb{N}}
+\newcommand{\Q}{\mathbb{Q}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\Z}{\mathbb{Z}}
+\newcommand{\RP}{\mathbb{R}P^2}
+\newcommand{\DB}{\mathrm{DB}}
+\newcommand{\Th}{\Theta}
+\newcommand{\Aut}{\operatorname{Aut}}
+\newcommand{\ind}{\mathbf{1}}
+\newcommand{\code}[1]{\texttt{\detokenize{#1}}}
+\newcommand{\id}[1]{\texttt{\small\nolinkurl{#1}}}
+
+\linespread{1.05}
+\setlength{\emergencystretch}{1.2em}
+\setlength{\belowcaptionskip}{5pt}
+\AddToHook{cmd/thebibliography/after}{\setlength{\itemsep}{2pt}\raggedright}
+\clubpenalty=10000
+\widowpenalty=10000
+\displaywidowpenalty=10000
+\raggedbottom
+
+\title{\textbf{A $\mathbf{29/24}$ upper bound for the Conway thrackle constant\\
+and extremal discharging barriers}}
+\author{Anders Houlberg\\[3pt]
+  \small Ainders Math Lab, Copenhagen, Denmark $\cdot$ Version 1.0.0 (17 December 2026)\\
+  \small\href{mailto:anders@ainders.dk}{\texttt{anders@ainders.dk}}\quad
+  \href{https://orcid.org/0009-0001-5943-3957}{ORCID: 0009-0001-5943-3957}}
+\date{}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+A \emph{thrackle} is a drawing of a finite simple graph $G=(V,E)$ in the plane
+(equivalently on $S^2$) in which every edge is a simple Jordan arc and every
+pair of distinct edges meets exactly once, either at a common endpoint or at a
+single proper transverse interior crossing. Conway's 1969 Thrackle Conjecture
+asserts that every thrackle satisfies $m\le n$, where $n=|V|$ and $m=|E|$,
+equivalently that the Conway thrackle constant
+$C_{78}:=\sup\{m/n : G\text{ admits a thrackle drawing}\}$ (Tao Constant~\code{78a})
+equals~$1$. We prove three main results.
+
+First, every finite simple planar thrackle satisfies
+\[
+  24m \le 29n \quad (n\ge 1),\qquad
+  24m \le 29n - 30 \quad (n\ge 6),\qquad
+  24m \le 29n - 60 \quad (\text{bipartite},\ n\ge 12),
+\]
+establishing $C_{78}\le \frac{29}{24}=1.2083333333\dots$, which improves the
+previous frontier $\frac{28}{23}\approx 1.21739130$~\cite{Gu2026} by
+$\frac{5}{552}\approx 0.009058$ ($4.27\times$ the gain of~\cite{Gu2026} over
+$\frac{50}{41}$~\cite{Dal2026}). Beyond Filkovi\'c's $n\le 16$
+bound~\cite{Fil2026} and $17$ previously certified graphs from~\cite{Dal2026}
+(including $\DB(10,10,0)$), the discharging proof requires only \emph{three} new
+forbidden graphs: $\Th(3,3,13)$, $\Th(3,5,11)$ ($n=18,m=19$), and
+$\Th(2,8,10)$ ($n=19,m=20$), and eliminates the special two-segment geometric
+lemma of~\cite{Gu2026} via clean integer segment charges ($\alpha=10$, $\beta=2$).
+
+Second, we prove two extremal barrier results for the relaxed class of
+finite connected bipartite subcubic planar graphs of minimum degree~$2$ and
+girth at least~$6$ equipped with the all-twisted sector system ($f\ge m-n+2$,
+realized with $f=m-n+2$ by reversing the rotation at every vertex of one
+bipartition): (i)~blowing up the $5$-regular planar snub of a
+$1\times 1\times k$ cube stack yields an infinite family $G_k$ ($k\ge 2$) of
+finite $2$-connected, bipartite, subcubic planar graphs on $S^2$ with
+$n=184k+104$, $m=224k+124$, and exact equality $23m=28n-60$, whose girth is~$10$
+and every minimal bicyclic subgraph has $n'\ge 19$ ($m'\ge 20$), avoiding all
+$n\le 18$ bicycles and $\DB(10,10,0)$---showing that no inequality $m\le cn+A$
+with $c<28/23$ and fixed $A$ follows from these relaxed hypotheses alone; and
+(ii)~finite $k\times k$ ($k\ge 2$) once-subdivided hexagonal grid patches form
+an infinite family of $2$-connected, bipartite, subcubic planar graphs on $S^2$
+with girth~$12$ and $m/n=6/5-O(1/k)\to 6/5$ whose smallest bicyclic subgraph is
+$\Th(2,10,10)$ at $(n,m)=(21,22)$, avoiding every bicycle on $n\le 20$ vertices
+and showing that no inequality $m\le cn+A$ with $c<6/5$ and fixed $A$ follows
+from those $n\le 20$ relaxed hypotheses alone. These barriers make no
+impossibility claim about arguments using additional necessary conditions of
+thrackle drawings.
+
+Third, we certify the non-thrackleability of $\Th(3,3,13)$, $\Th(3,5,11)$, and
+$\Th(2,8,10)$ under the exact $4$-edge genus-$0$ combinatorial-map SAT encoding
+using a Cairns--Nikolayevsky parity hub law and exact
+$\Aut(G)\times\langle R\rangle$ orbit reductions across $24+32+72=128$
+exhaustive cubes. All $128$ trimmed backward-core RUP proofs ($77{,}841{,}357$
+canonical replay steps; $77{,}841{,}377$ discovery-order manifest steps;
+$384$ files packaged in three companion tarballs totaling $6.07$\,GB, of which
+$5.97$\,GB are compressed \code{.xz} proofs, distributed as companion files
+of the \code{v1.0.0} archival release) were
+independently replayed without a SAT solver by a strict C11 verifier with exact
+step-count checking. The discharging arithmetic, parity hub law, abstract
+RUP/orbit soundness, and barrier Euler identities are formalized in a standalone
+pure-\code{Init} Lean~4.34.1 development ($44$ audited theorems, zero Mathlib,
+zero \code{sorry}, zero \code{native_decide}, independently replayed via
+\code{leanchecker -v --fresh} and cross-checked live against Python DP tables);
+topological and graph-to-SAT bridges remain paper proofs and external
+certificates (Table~\ref{tab:scope}).
+
+\medskip
+\noindent\textbf{Keywords}\quad Conway thrackle conjecture, Tao Constant 78a,
+discharging method, extremal planar maps, SAT proof verification, DRAT/RUP,
+Lean~4 formalization.\\
+\textbf{MSC 2020}\quad 05C10, 05C35, 68T20, 68V15.
+\end{abstract}
+
+\section{Introduction and main results}\label{sec:intro}
+
+A \emph{thrackle} is a drawing of a finite simple graph $G=(V,E)$ in the plane
+(equivalently on the sphere $S^2$) such that every edge is a simple Jordan arc
+between its endpoints, no edge passes through a non-incident vertex, and every
+two distinct edges meet in precisely one point: either at a shared endpoint with
+no interior intersection, or at a single proper transverse interior crossing.
+Write $n=|V(G)|$, $m=|E(G)|$, and
+$t(n):=\max\{|E(G)| : |V(G)|=n,\ G\text{ admits a thrackle drawing}\}$.
+Conway's 1969 Thrackle Conjecture asserts that $t(n)=n$ for all $n\ge 3$.
+Equivalently, the \emph{Conway thrackle constant} (Entry~\code{78a} of Terence
+Tao's optimization-constants table),
+\[
+  C_{78} \;:=\; \sup\left\{\frac{|E(G)|}{|V(G)|} : G\text{ admits a thrackle drawing in the plane}\right\}
+  \;=\; \sup_{n\ge 1}\frac{t(n)}{n},
+\]
+is conjectured to equal $1$; since every cycle $C_n$ with $n\ge 5$ admits a
+thrackle drawing~\cite{Woodall1971,FP2011}, the lower bound $C_{78}\ge 1$ is
+immediate.
+
+Unconditional linear upper bounds began with Lov\'asz, Pach, and
+Szegedy~\cite{LPS1997} ($m\le 2n-3$) and Cairns and Nikolayevsky~\cite{CN2000}
+($m\le \frac{3}{2}(n-1)$ via parity embeddings on $S^2$ and $\RP$), followed by
+a sequence of refinements through $\frac{167}{117}n<1.428n$~\cite{FP2011},
+$\frac{7}{5}(n-1)$~\cite{GX2017}, $1.3984n$~\cite{FP2019}, and
+$1.393(n-1)$~\cite{Xu2021}. Between September and December~2026,
+computer-assisted local-obstruction censuses paired with discharging rapidly
+drove the upper bound from $\frac{18}{13}$~\cite{Toth2026,Scoppetto2026} and
+$\frac{4}{3}$~\cite{Simon2026,Tomar2026} down to
+$\frac{5}{4}$~\cite{Fil2026,Xia2026}, $\frac{87}{70}$~\cite{Song2026},
+$\frac{50}{41}$~\cite{Dal2026}, and $\frac{28}{23}$~\cite{Gu2026}; see
+Table~\ref{tab:history}. Concurrently, Jandhyala~\cite{Jandhyala2026}
+established that realizability of prescribed signed thrackle data on $S^2$ is
+completely determined by $4$-edge restrictions, providing the theoretical
+completeness counterpart to the $4$-edge SAT encoding used in~\cite{Dal2026}
+and here.
+
+\begin{table}[t]
+\centering
+\caption{Progression of linear upper bounds $C_{78}\le c$ for finite simple planar thrackles.}
+\label{tab:history}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrl@{}}
+\toprule
+Reference & Upper bound & Decimal $c$ & Principal method \\
+\midrule
+Lov\'asz--Pach--Szegedy (1997)~\cite{LPS1997} & $2n-3$ & $2.000000$ & $C_4$-free + bipartite reduction \\
+Cairns--Nikolayevsky (2000)~\cite{CN2000} & $\frac{3}{2}(n-1)$ & $1.500000$ & Parity embeddings on $S^2/\RP$ \\
+Fulek--Pach (2011)~\cite{FP2011} & $\frac{167}{117}n$ & $1.427350$ & Bipartite discharging + doubling \\
+Goddyn--Xu (2017)~\cite{GX2017} & $\frac{7}{5}(n-1)$ & $1.400000$ & Refined parity-map discharging \\
+Fulek--Pach (2019)~\cite{FP2019} & $1.3984\,n$ & $1.398400$ & Extended forbidden configurations \\
+Xu (2021)~\cite{Xu2021} & $1.393(n-1)$ & $1.393000$ & Local face discharging \\
+T\'oth~\cite{Toth2026}; Scoppetto~\cite{Scoppetto2026} (Sep--Oct 2026) & $\frac{18}{13}(n-1)$ & $1.384615$ & Small-face exclusions (abs.\ $1.385$) \\
+Simon~\cite{Simon2026}; Tomar~\cite{Tomar2026} (Oct--Nov 2026) & $\frac{4}{3}(n-1)$ & $1.333333$ & Support lemmas + $n\le 12$ exclusions \\
+Filkovi\'c~\cite{Fil2026}; Xiang~\cite{Xia2026} (Dec 2026) & $\frac{5}{4}(n-1)$ & $1.250000$ & $n\le 16$ / $n\le 14$ SAT census \\
+Song (Dec 4, 2026)~\cite{Song2026} & $\lfloor\frac{87n-90}{70}\rfloor$ ($n\ge 6$) & $1.242857$ & Decagon pairs + $\Th(2,8,8)$ LRAT \\
+Daley (Dec 2, 2026)~\cite{Dal2026} & $\frac{50}{41}(n-1)$ & $1.219512$ & 183 graphs incl.\ $\DB(10,10,0)$ \\
+Gu (Dec 14, 2026)~\cite{Gu2026} & $\frac{28}{23}n-\frac{30}{23}$ ($n\ge 6$) & $1.217391$ & Sector-walk segment discharging \\
+\textbf{This work (Dec 17, 2026)} & $\mathbf{\frac{29}{24}n-\frac{5}{4}}$ ($n\ge 6$) & $\mathbf{1.208333}$ & \textbf{3 new graphs + Lean~4.34.1} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We denote by $\Th(a,b,c)$ ($1\le a\le b\le c$) the theta graph formed by three
+internally vertex-disjoint paths of lengths $a,b,c$ between two degree-$3$ hubs
+($n=a+b+c-1$, $m=a+b+c$), and by $\DB(s,t,\ell)$ ($3\le s\le t$, $\ell\ge 0$)
+the dumbbell graph consisting of cycles of lengths $s$ and $t$ joined by a path
+of length $\ell$ whose interior avoids both cycles ($n=s+t+\ell-1$,
+$m=s+t+\ell$; when $\ell=0$ the two cycles share a single degree-$4$ vertex).
+Our three main theorems are as follows.
+
+\begin{theorem}[Main Edge Bound: $C_{78}\le 29/24$]\label{thm:main}
+Let $G=(V,E)$ be a finite simple graph with $n=|V|\ge 1$ vertices and $m=|E|$
+edges that admits a planar thrackle drawing. Then
+\[
+  24m \le 29n \quad (\text{for all } n\ge 1), \qquad
+  24m \le 29n - 30 \quad (\text{for all } n\ge 6),
+\]
+and if $G$ is bipartite with $n\ge 12$, then $24m \le 29n - 60$. Consequently,
+\[
+  C_{78} \;\le\; \frac{29}{24} \;=\; 1.2083333333\dots
+  \;=\; \frac{28}{23} - \frac{5}{552}.
+\]
+\end{theorem}
+
+The reduction $-\frac{5}{552}\approx -0.009058$ below~\cite{Gu2026} is
+$\frac{5/552}{2/943}=\frac{4715}{1104}\approx 4.2708\times$ the improvement
+achieved by~\cite{Gu2026} over~\cite{Dal2026}. Notice that~\cite{Gu2026} did
+not use Daley's already-certified decagonal figure-eight $\DB(10,10,0)$, leaving
+open whether merely incorporating $\DB(10,10,0)$ and optimizing the
+discharging weights could already beat $28/23$ with zero new SAT proofs. In the
+relaxed classes specified below, the second theorem rules out slopes below
+$28/23$ and $6/5$, respectively.
+
+\begin{theorem}[Extremal discharging barriers]\label{thm:barrier}
+Consider the relaxed class of finite connected bipartite subcubic planar graphs
+of minimum degree~$2$ and girth at least~$6$, equipped with the all-twisted
+sector construction (whose closed walks have even length, total length~$2m$, no
+immediate edge reversals, and $f\ge m-n+2$; reversing the cyclic rotation at
+every vertex of one bipartition of a spherical embedding witnesses this sector
+system with $f=m-n+2$).
+\begin{enumerate}
+  \item[\emph{(i)}] \textbf{Obstruction to slopes below $28/23$ for the relaxed class avoiding $n\le 18$ bicycles and $\DB(10,10,0)$.}
+  For every integer $k\ge 2$, there exists an explicit finite $2$-connected,
+  bipartite, subcubic ($\Delta=3$), planar graph $G_k$ on $S^2$ with
+  \[
+    n(G_k) = 184k + 104,\qquad
+    m(G_k) = 224k + 124,\qquad
+    23\,m(G_k) = 28\,n(G_k) - 60,
+  \]
+  whose girth is $10$, which contains no figure-eight $\DB(s,t,0)$ (in
+  particular no $\DB(10,10,0)$), and whose every minimal bicyclic subgraph has
+  at least $19$ vertices and $20$ edges (smallest obstructions $\Th(2,8,10)$,
+  $\Th(4,8,8)$, and $\DB(10,10,1)$). Smaller spherical instances attaining the
+  exact identity $23m=28n-60$ with the same avoidance properties occur at
+  $(n,m)=(150,180)$ (blown-up icosahedron) and $(288,348)$ (blown-up snub cube).
+  Consequently, for any fixed $c<28/23$ and fixed additive constant $A$,
+  sufficiently large $G_k$ violate $m\le cn+A$, so no such linear bound follows
+  from these relaxed hypotheses together with exclusion of all $n\le 18$
+  bicycles and $\DB(10,10,0)$ (in particular all $183$ graphs of~\cite{Dal2026})
+  alone.
+  \item[\emph{(ii)}] \textbf{Obstruction to slopes below $6/5$ for the relaxed class avoiding $n\le 20$ bicycles.}
+  Every finite cellular map on $S^2$ whose faces are all $12$-cycles satisfies
+  $5m = 6n - 12$. Subdividing every edge once in a finite $k\times k$ ($k\ge 2$)
+  hexagonal grid patch yields an infinite family of finite $2$-connected,
+  bipartite, subcubic planar graphs on $S^2$ with girth~$12$ and
+  $m/n = 6/5 - O(1/k)\to 6/5$ whose smallest bicyclic subgraph is
+  $\Th(2,10,10)$ at $(n,m)=(21,22)$, avoiding every bicyclic graph on
+  $n\le 20$ vertices. Hence for any fixed $c<6/5$ and fixed $A$, sufficiently
+  large members violate $m\le cn+A$, so no such bound follows from these relaxed
+  hypotheses and $n\le 20$ bicycle exclusions alone.
+\end{enumerate}
+Neither part makes an impossibility claim about arguments using additional
+necessary conditions of thrackle drawings beyond these relaxed hypotheses.
+\end{theorem}
+
+In the relaxed class of Theorem~\ref{thm:barrier}(i), an improvement
+by adding forbidden bicycles alone must exclude all sufficiently large $G_k$.
+This requires an obstruction on at least $19$ vertices.
+We use $\Th(2,8,10)$, present in every $G_k$, along with two
+$18$-vertex graphs. The three additions are sufficient for our proof;
+we do not claim minimality.
+
+\begin{theorem}[Three New Forbidden Planar Thrackle Obstructions]\label{thm:sat}
+None of the three bipartite theta graphs
+\[
+  \Th(3,3,13)\ (n=18, m=19),\qquad
+  \Th(3,5,11)\ (n=18, m=19),\qquad
+  \Th(2,8,10)\ (n=19, m=20)
+\]
+admits a planar thrackle drawing.
+\end{theorem}
+
+\paragraph{Paper organization and verification architecture.}
+Section~\ref{sec:basis} itemizes the exact upstream obstruction basis
+(\cite{Fil2026} and $17$ graphs from~\cite{Dal2026}), gives the self-contained
+sector-walk parity-Euler bound $f\ge m-n+\chi$, and derives the sharpened
+shared-edge and distance tables. Section~\ref{sec:discharging} proves
+Theorem~\ref{thm:main} with exact integer segment charges ($\alpha=10$,
+$\beta=2$), all $75$ short-cycle partitions, certified knapsack potentials for
+$d\in\{12,14,16,18,20\}$, and the asymptotic slope $58/13\le 50/11$ for
+$d\ge 22$. Section~\ref{sec:barriers} proves Theorem~\ref{thm:barrier}.
+Section~\ref{sec:sat} proves Theorem~\ref{thm:sat}, establishing the
+Cairns--Nikolayevsky parity hub law, the exact $\Aut(G)\times\langle R\rangle$
+cubings ($24+32+72=128$ cubes), genus-$0$ SAT controls, and the zero-SAT-solver
+backward-core RUP replay ledger. Section~\ref{sec:verification} documents the
+pure-\code{Init} Lean~4.34.1 formalization, presents a
+verification scope table separating every trust layer, and states
+reproducibility instructions and our AI-assistance disclosure.
+
+\section{Finite obstruction basis, sector walks, and separation}\label{sec:basis}
+
+\subsection{Exact forbidden-graph dependency basis}\label{sec:deps}
+
+Every finite forbidden subgraph invoked in Theorem~\ref{thm:main} comes from
+precisely four sources:
+\begin{enumerate}
+  \item \emph{Exclusion of $C_4$ (elementary):} Going around a $4$-cycle in a
+  thrackle, the two interior crossings of opposite edges occur in the cyclic
+  order $x,y,x,y$. Separating the two strands at $x$ inside a small disk and
+  closing each piece without introducing crossings yields two closed curves in
+  the plane meeting transversely once (at $y$), contradicting the even crossing
+  parity of closed curves in $\R^2$.
+  \item \emph{Small orders $n\le 16$ (\cite[Theorem~1.1]{Fil2026}):} Every
+  planar thrackle on at most $16$ vertices satisfies $m\le n$. Consequently,
+  every connected subgraph of a planar thrackle with at most $17$ edges contains
+  at most one cycle (if it contained two cycles, retaining a spanning tree plus
+  two cycle-closing edges and deleting leaves would give a connected subgraph
+  with $m'=n'+1\le 17$, hence $n'\le 16$ and $m'>n'$, impossible).
+  \item \emph{Seventeen certified graphs from Daley~\cite{Dal2026} (commit \code{07fa52c}):}
+  Table~\ref{tab:dal2026} itemizes all $17$ graphs used beyond $n\le 16$,
+  together with their exact cube counts and backward-core RUP replay step counts
+  audited in \code{Dal2026_manifest.json} (pinned \code{laws_sha256}
+  \code{2ae9ef57...d400b17} and \code{verifier_src_sha256}
+  \code{448ded23...34b54ac}). Note that~\cite{Gu2026} used the first $16$ of
+  these graphs and omitted $\DB(10,10,0)$.
+  \item \emph{Three newly certified graphs (Theorem~\ref{thm:sat}):}
+  $\Th(3,3,13)$ ($n=18,m=19$), $\Th(3,5,11)$ ($n=18,m=19$), and $\Th(2,8,10)$
+  ($n=19,m=20$), certified in Section~\ref{sec:sat}.
+\end{enumerate}
+
+\begin{table}[t]
+\centering
+\caption{Complete inventory of all $17$ upstream forbidden graphs invoked from~\cite{Dal2026} (commit \code{07fa52c}, audited in \code{Dal2026_manifest.json}) plus the $3$ newly certified graphs of Theorem~\ref{thm:sat} (canonical replay counts; discovery-order manifests sum to $7{,}501{,}238$ for $\Th(3,3,13)$ and $77{,}841{,}377$ total, see Section~\ref{sec:rup}).}
+\label{tab:dal2026}
+\scriptsize
+\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{@{}lccrr@{\hspace{10pt}}lccrr@{}}
+\toprule
+Graph & $(n,m)$ & Cubes & Core RUP steps & Role & Graph & $(n,m)$ & Cubes & Core RUP steps & Role \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Upstream graphs from Daley~\cite{Dal2026} ($17$ graphs, $172$ cubes, $51{,}893{,}648$ core RUP steps):}} \\
+$\Th(2,4,12)$ & $(17,18)$ & $4$ & $983{,}225$ & $\max_e$ & $\DB(8,8,2)$ & $(17,18)$ & $4$ & $622{,}614$ & $\mathrm{gap}$ \\
+$\Th(2,6,10)$ & $(17,18)$ & $4$ & $1{,}278{,}071$ & $\max_e$ & $\DB(8,10,0)$ & $(17,18)$ & $4$ & $1{,}053{,}389$ & $\mathrm{gap}$ \\
+$\Th(2,8,8)$ & $(17,18)$ & $4$ & $1{,}357{,}051$ & $\max_e$ & $\Th(1,7,11)$ & $(18,19)$ & $16$ & $4{,}476{,}812$ & $\max_e$ \\
+$\Th(4,4,10)$ & $(17,18)$ & $4$ & $2{,}219{,}279$ & $\max_e$ & $\Th(1,9,9)$ & $(18,19)$ & $16$ & $4{,}680{,}036$ & $\max_e$ \\
+$\Th(4,6,8)$ & $(17,18)$ & $4$ & $1{,}946{,}391$ & $\max_e$ & $\Th(3,7,9)$ & $(18,19)$ & $16$ & $6{,}885{,}059$ & $\max_e$ \\
+$\DB(6,6,6)$ & $(17,18)$ & $4$ & $501{,}569$ & $\mathrm{gap}$ & $\DB(6,10,3)$ & $(18,19)$ & $16$ & $2{,}748{,}610$ & $\mathrm{gap}$ \\
+$\DB(6,8,4)$ & $(17,18)$ & $4$ & $657{,}384$ & $\mathrm{gap}$ & $\DB(8,10,1)$ & $(18,19)$ & $16$ & $2{,}438{,}510$ & $\mathrm{gap}$ \\
+$\DB(6,10,2)$ & $(17,18)$ & $4$ & $660{,}966$ & $\mathrm{gap}$ & $\DB(10,10,0)$ & $(19,20)$ & $48$ & $18{,}414{,}545$ & $\mathrm{gap}$ \\
+$\DB(6,12,0)$ & $(17,18)$ & $4$ & $970{,}137$ & $d=18$ & & & & & \\
+\midrule
+\multicolumn{10}{@{}l}{\emph{Newly certified graphs in this work (Theorem~\ref{thm:sat}: $3$ graphs, $128$ cubes, $77{,}841{,}357$ canonical core RUP steps):}} \\
+$\Th(3,3,13)$ & $(18,19)$ & $24$ & $7{,}501{,}218$ & $\max_e$ & $\Th(2,8,10)$ & $(19,20)$ & $72$ & $54{,}121{,}309$ & $\max_e$ \\
+$\Th(3,5,11)$ & $(18,19)$ & $32$ & $16{,}218{,}830$ & $\max_e$ & & & & & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Sector walks and the parity-Euler lower bound}\label{sec:walks}
+
+Following Cairns--Nikolayevsky~\cite{CN2000} and Gu~\cite[\S2]{Gu2026}, we
+work directly on arbitrary (not necessarily $2$-connected or bipartite)
+connected thrackles with $m>n$ after leaf deletion. Let $G$ be a connected
+planar thrackle with $m>n$. Repeatedly delete degree-$1$ leaves; this preserves
+$m-n>0$ and leaves a connected thrackle (still denoted $G$ with $n$ vertices
+and $m$ edges throughout Sections~\ref{sec:basis}--\ref{sec:discharging}) with
+minimum degree $\delta(G)\ge 2$ that is not a single cycle. At a multiple
+interior crossing the ends of every pair of strands alternate on the boundary
+of a small disk. Place their ends in the same cyclic order on a smaller circle
+in generic position and join the corresponding ends through the annulus
+without crossings. Inside the circle draw chords. Every pair crosses once,
+with no triple crossings.
+
+At each vertex $v\in V(G)$, the cyclic rotation of incident half-edges around
+$v$ defines $\deg(v)$ \emph{sectors} between consecutive half-edges (at a
+degree-$2$ vertex the two sides form two distinct sectors). Form an auxiliary
+$2$-regular graph whose vertices are all $\sum_v \deg(v) = 2m$ sectors:
+temporarily orient each edge $e=uv$ from $u$ to $v$, and join the sector
+immediately to the \emph{left} of $e$ at $u$ to the sector immediately to the
+\emph{right} of $e$ at $v$, and the sector to the \emph{right} of $e$ at $u$ to
+the sector to the \emph{left} of $e$ at $v$. Reversing the orientation of $e$
+swaps left and right at both endpoints and leaves both links unchanged. Every
+sector has degree~$2$ in the auxiliary graph, so it decomposes into $f\ge 1$
+disjoint cycles. Projecting these cycles to $G$ yields $f$ closed walks of
+total length $2m$ covering every edge of $G$ twice, with no immediate edge
+reversals (since $\delta(G)\ge 2$). Traversing an edge switches the side of the
+current sector relative to the direction of travel, while turning within a
+sector at a vertex preserves it; hence every closed walk has \emph{even}
+length.
+
+\begin{lemma}[Parity-Euler Sector-Walk Bound, after~\cite{CN2000,Gu2026}]\label{lem:euler}
+Let $G$ be a connected leaf-free planar thrackle with $n$ vertices, $m$ edges,
+and $f$ closed sector walks. Set $\chi:=2$ if $G$ is bipartite and $\chi:=1$
+otherwise. Then
+\begin{equation}\label{eq:euler}
+  f \;\ge\; m - n + \chi.
+\end{equation}
+\end{lemma}
+\begin{proof}
+Let $\mathcal{E}_0(G)\subseteq \mathbb{F}_2^{E(G)}$ be the subspace of edge
+sets $Z\subseteq E(G)$ having even cardinality $|Z|\equiv 0\pmod 2$ and even
+degree $\deg_Z(v)\equiv 0\pmod 2$ at every vertex $v\in V(G)$. Because $G$ is
+connected, its binary cycle space has dimension $m-n+1$. Imposing $|Z|\equiv 0\pmod 2$
+is at most one linear constraint, and holds automatically whenever $G$ is
+bipartite (every even-degree subgraph decomposes into even cycles). Thus
+$\dim_{\mathbb{F}_2}\mathcal{E}_0(G)\ge m-n+\chi-1$.
+
+For each $Z\in\mathcal{E}_0(G)$, subdivide the drawing of $Z$ at all interior
+crossings between edges of $Z$; every vertex of the resulting plane graph has
+even degree, so its faces admit a proper black--white $2$-colouring (unique up
+to global colour swap). Restricting this colouring to small neighbourhoods of
+the vertices of $G$ assigns a colour to every sector of $G$. For any edge
+$e=uv\in E(G)$, the number of crossings between the interior of $e$ and edges of
+$Z\setminus\{e\}$ equals
+\[
+  |Z| - \deg_Z(u) - \deg_Z(v) + \ind_{\{e\in Z\}} \;\equiv\; \ind_{\{e\in Z\}} \pmod 2,
+\]
+because $e$ crosses every edge of $Z$ not incident to $u$ or $v$ exactly once.
+Moving closely along one side of $e$ from $u$ to $v$ crosses edges of $Z$ with
+parity $\ind_{\{e\in Z\}}$; stepping across $e$ at $v$ to the opposite side
+flips the colour again if and only if $e\in Z$. Therefore the two endpoints of
+every auxiliary sector link have the \emph{same} colour, so the colouring is
+constant on each of the $f$ closed sector walks. Conversely, $e\in Z$ holds if
+and only if the two sectors flanking a half-edge of $e$ have opposite colours,
+so $Z$ is uniquely determined by the colouring modulo global colour swap.
+Hence $2^{\dim\mathcal{E}_0(G)}\le 2^{f-1}$, giving
+$f-1\ge m-n+\chi-1$, i.e.~\eqref{eq:euler}.
+\end{proof}
+
+\begin{lemma}[Simple Walks of Length $\le 16$ and Short Cycles]\label{lem:simple}
+In a connected leaf-free planar thrackle $G$ with $m>n$:
+\begin{enumerate}
+  \item[\emph{(a)}] Every closed sector walk of length at most $16$ is a simple
+  even cycle, and no two distinct closed sector walks have the same cycle of
+  length at most $16$ as support.
+  \item[\emph{(b)}] Every closed sector walk of length strictly less than $12$
+  is a simple cycle of length $s\in\{6,8,10\}$, hereafter called a \emph{short
+  cycle}.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+Let $W$ be a closed sector walk of length $d\le 16$, and let $H\subseteq G$ be
+the subgraph spanned by the edges of $W$. Because $W$ is a closed walk without
+immediate reversals, $H$ is connected, has at most $16\le 17$ edges, and has
+minimum degree $\delta(H)\ge 2$. By~\cite[Theorem~1.1]{Fil2026}, $H$ contains
+at most one cycle, so $H$ is a single simple cycle $C$ of length $|C|\le d$.
+Every edge of $C$ is traversed exactly twice across all sector walks. If $W$
+traversed $C$ twice (or if two distinct sector walks both had support $C$),
+then at every vertex $v\in V(C)$ both sectors between the two incident edges of
+$C$ would be consumed by $C$, leaving no room for any other incident edge at
+$v$; by connectivity of $G$ this would force $G=C$, contradicting $m>n$. Hence
+$W=C$ is a simple even cycle, uniquely determined by $C$. Since $C_4$ is not
+thrackleable and every walk has even length, any walk with $d<12$ has
+$d\in\{6,8,10\}$.
+\end{proof}
+
+\subsection{Sharpened shared-edge caps and short-cycle distances}\label{sec:caps}
+
+\begin{lemma}[Shared-Edge Caps and Pairwise Distances]\label{lem:caps}
+Assuming Theorem~\ref{thm:sat} together with Section~\ref{sec:deps}, let $G$ be
+a connected leaf-free planar thrackle with $m>n$.
+\begin{enumerate}
+  \item[\emph{(a)}] \emph{Shared-edge caps:} Let $C$ be a simple short cycle
+  of length $s\in\{6,8,10\}$ and let $D$ be another simple even cycle of length
+  $d\le 16$. If $C$ and $D$ share $a\ge 1$ edges, then $C\cap D$ is a single
+  path of length $a$, $C\cup D\cong\Th(a,s-a,d-a)$, and $a\le \max_e(d,s)$ as
+  listed in Table~\ref{tab:caps}. In particular, distinct short cycles are
+  pairwise edge-disjoint.
+  \item[\emph{(b)}] \emph{Pairwise vertex-distance bounds:} Distinct short
+  cycles $C_1,C_2$ of lengths $s,t\in\{6,8,10\}$ are pairwise vertex-disjoint
+  and satisfy $\mathrm{dist}_G(V(C_1),V(C_2))\ge \mathrm{gap}(s,t)$ as listed
+  in Table~\ref{tab:caps}.
+\end{enumerate}
+\end{lemma}
+\begin{proof}
+(a) Suppose $C\cap D$ is disconnected. Cutting $D\setminus E(C)$ at every visit
+to $V(C)$ produces at least two nonempty returning paths whose lengths sum to
+$d-a$; the shortest such path $P$ has length $\le \lfloor(d-a)/2\rfloor\le 7$.
+Then $C\cup P$ is a connected bicyclic subgraph with at most $10+7=17$ edges,
+contradicting~\cite[Theorem~1.1]{Fil2026}. Thus $C\cap D$ is a path of length
+$a\in\{1,\dots,s-1\}$ and $C\cup D\cong \Th(a,s-a,d-a)$ has $s+d-a$ edges.
+Every $(s,d,a)$ with $1\le a\le s-1$ and $a>\max_e(d,s)$ in
+Table~\ref{tab:caps} yields a forbidden theta graph:
+\begin{itemize}
+  \item If $s+d-a\le 17$, excluded by~\cite[Theorem~1.1]{Fil2026}; if any two
+  legs sum to $4$, contains $C_4$.
+  \item If $s+d-a=18$, all three legs are even and the two shortest sum to
+  $\le 10$; sorting yields one of the five $18$-edge theta graphs in
+  Table~\ref{tab:dal2026} (or a $C_4$).
+  \item If $s+d-a=19$, the remaining cases above Table~\ref{tab:caps} are:
+  $(s,d,a)=(8,12,1)\mapsto \Th(1,7,11)$, $(10,10,1)\mapsto \Th(1,9,9)$,
+  $(10,12,3)\mapsto \Th(3,7,9)$, $(10,16,7)\mapsto \Th(3,7,9)$ (all in
+  Table~\ref{tab:dal2026}); $(6,16,3)\mapsto \Th(3,3,13)$ (Theorem~\ref{thm:sat});
+  and $(8,14,3),(8,16,5)\mapsto \Th(3,5,11)$ (Theorem~\ref{thm:sat}).
+  \item If $s+d-a=20$, the unique case above Table~\ref{tab:caps} is
+  $(s,d,a)=(10,12,2)\mapsto \Th(2,8,10)$ (Theorem~\ref{thm:sat}).
+\end{itemize}
+In particular, for $d\in\{6,8,10\}$, every $a\ge 1$ gives $s+d-a\le 19$ with
+only $(10,10,1)\mapsto\Th(1,9,9)$ at $19$, so short cycles are pairwise
+edge-disjoint.
+
+(b) If distinct short cycles $C_1,C_2$ share at least two vertices, then $C_2$
+contains a returning path to $C_1$ of length $\le \lfloor 10/2\rfloor=5$,
+producing a bicyclic subgraph on at most $10+5=15\le 17$ edges, impossible. If
+they share one vertex or are disjoint at distance $\ell\ge 0$, taking a
+shortest path between them yields $\DB(s,t,\ell)$ with $s+t+\ell$ edges. For
+every $0\le\ell<\mathrm{gap}(s,t)$ in Table~\ref{tab:caps}, either
+$s+t+\ell\le 17$ (\cite{Fil2026}), or $\DB(s,t,\ell)$ is one of the nine
+dumbbells in Table~\ref{tab:dal2026}, notably $\DB(10,10,0)$ which raises
+$\mathrm{gap}(10,10)$ from $0$ to $1$ and makes all short cycles pairwise
+vertex-disjoint.
+\end{proof}
+
+\begin{table}[t]
+\centering
+\caption{Exact shared-edge caps $\max_e(d,s)$ and pairwise short-cycle distances $\mathrm{gap}(s,t)$ derived in Lemma~\ref{lem:caps}. Entries sharpened relative to~\cite{Gu2026} are highlighted in bold with their certifying graph.}
+\label{tab:caps}
+\footnotesize
+\begin{tabular}{@{}c@{\hspace{12pt}}ccc@{\hspace{24pt}}ccc@{}}
+\toprule
+& \multicolumn{3}{c}{$\max_e(d,s)$} & \multicolumn{3}{c}{$\mathrm{gap}(s,t)$} \\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$s$ & $d=12$ & $d=14$ & $d=16$ & $t=6$ & $t=8$ & $t=10$ \\
+\midrule
+$6$ & $0$ & $1$ & $\mathbf{2}$ {\scriptsize ($\Th(3,3,13)$)} & $7$ & $5$ & $4$ \\
+$8$ & $0$ & $\mathbf{2}$ {\scriptsize ($\Th(3,5,11)$)} & $\mathbf{4}$ {\scriptsize ($\Th(3,5,11)$)} & $5$ & $3$ & $2$ \\
+$10$ & $\mathbf{1}$ {\scriptsize ($\Th(2,8,10)$)} & $5$ & $\mathbf{6}$ {\scriptsize ($\Th(3,7,9)$)} & $4$ & $2$ & $\mathbf{1}$ {\scriptsize ($\DB(10,10,0)$)} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Proof of Theorem~\ref{thm:main}: integer segment-charge discharging}\label{sec:discharging}
+
+Call a vertex $v\in V(G)$ a \emph{branch vertex} if $\deg(v)\ge 3$. Because $G$
+is connected and not a cycle, every short cycle $C$ contains at least one
+branch vertex. Cutting $C$ at all its branch vertices partitions $E(C)$ into
+$b_C\ge 1$ edge-disjoint \emph{segments}. With one branch vertex the
+segment is the entire closed cycle. Otherwise each segment is a path.
+Set $b:=\sum_C b_C$,
+summed over all short cycles. Because distinct short cycles are pairwise
+vertex-disjoint by Lemma~\ref{lem:caps}(b), at most one short cycle passes through each branch
+vertex $v$, and hence
+\begin{equation}\label{eq:branch}
+  b \;=\; \sum_{C} b_C \;\le\; \sum_{v\in V(G)} (\deg(v) - 2) \;=\; 2(m - n).
+\end{equation}
+
+Every edge of a segment $S$ of length $e$ on a short cycle $C$ appears twice
+across the closed sector walks. Because all internal vertices of $S$ have
+degree~$2$, the second traversal of all $e$ edges of $S$ occurs consecutively
+along a single closed sector walk $W$. By Lemma~\ref{lem:simple} and
+Lemma~\ref{lem:caps}(a), $W$ has even length $d\ge 12$ (a \emph{long walk}),
+and at both endpoints of $S$ the walk $W$ must turn away from $C$ (the unique
+sector between the two edges of $C$ at a branch vertex is already used by $C$).
+We label each such landing on $W$ by the pair $(s,e)$, where $s\in\{6,8,10\}$
+is the length of $C$ and $1\le e\le s$ is the length of $S$.
+
+We assign to every segment $(s,e)$ an exact integer \emph{charge} $c(s,e)$ and
+an additive \emph{gap-inclusive footprint} $q(s,e):=e+z_s$ with
+$(z_6,z_8,z_{10}):=(7,3,1)$, defined in Table~\ref{tab:weights} (corresponding
+to discharging parameters $\alpha=10$, $\beta=2$, target walk length $L=12$).
+
+\begin{table}[t]
+\centering
+\caption{Exact integer segment charges $c(s,e)$ and footprints $q(s,e)=e+z_s$ for Theorem~\ref{thm:main} ($\alpha=10$, $\beta=2$, $L=12$).}
+\label{tab:weights}
+\footnotesize
+\begin{tabular}{@{}cccc@{}}
+\toprule
+$s$ & $q(s,e)$ & Formula for $c(s,e)$ ($1\le e\le s$) & Values of $c(s,e)$ for $e=1,\dots,s$ \\
+\midrule
+$6$ & $e+7$ & explicit table & $12,\ 18,\ 28,\ 42,\ 47,\ 58$ \\
+$8$ & $e+3$ & $5e - 2$ & $3,\ 8,\ 13,\ 18,\ 23,\ 28,\ 33,\ 38$ \\
+$10$ & $e+1$ & $2e - 2$ & $0,\ 2,\ 4,\ 6,\ 8,\ 10,\ 12,\ 14,\ 16,\ 18$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{lemma}[Footprint Packing on Long Walks]\label{lem:footprint}
+For every long closed sector walk $W$ of even length $d\ge 12$,
+\begin{equation}\label{eq:footprint}
+  \sum_{(s,e)\in W} q(s,e) \;\le\; d.
+\end{equation}
+\end{lemma}
+\begin{proof}
+If $W$ carries no segments, \eqref{eq:footprint} is trivial. If $W$ carries
+exactly one segment $(s,e)$, then $q(s,e)=e+z_s\le d$: for $d\in\{12,14,16\}$
+this follows directly from Table~\ref{tab:caps} ($d=12$: $1+1=2\le 12$; $d=14$:
+$\max(1+7,2+3,5+1)=8\le 14$; $d=16$: $\max(2+7,4+3,6+1)=9\le 16$), and for
+$d\ge 18$ we have $e+z_s\le s+z_s\le 13<18\le d$.
+
+Now suppose $W$ carries $k\ge 2$ segments in cyclic order along $W$. Between
+any two consecutive segments $(s_i,e_i)$ and $(s_{i+1},e_{i+1})$ (indices mod
+$k$), let $g_i$ be the number of edges traversed by $W$ between leaving the
+first short cycle $C_i$ and entering the next short cycle $C_{i+1}$.
+\begin{itemize}
+  \item If $C_i\neq C_{i+1}$, then $g_i\ge \mathrm{dist}_G(V(C_i),V(C_{i+1}))
+  \ge \mathrm{gap}(s_i,s_{i+1})$. Direct inspection of Table~\ref{tab:caps}
+  gives $z_s+z_t\le 2\,\mathrm{gap}(s,t)$ for all $s,t\in\{6,8,10\}$:
+  $(6,6)$: $14\le 14$; $(6,8)$: $10\le 10$; $(6,10)$: $8\le 8$; $(8,8)$:
+  $6\le 6$; $(8,10)$: $4\le 4$; $(10,10)$: $2\le 2$. Hence
+  $g_i\ge (z_{s_i}+z_{s_{i+1}})/2$.
+  \item If $C_i=C_{i+1}$, consider the prefix of the walk from leaving $C_i$ to
+  its first return to $V(C_i)$, of length $g'_i\le g_i$. We claim
+  $g'_i\ge 18-s_i$. Otherwise the subgraph spanned by $C_i$ and this returning
+  stretch is connected and uses at most $s_i + g'_i\le 17$ edges, so
+  by~\cite[Theorem~1.1]{Fil2026} it contains no cycle other than $C_i$ and thus
+  consists of $C_i$ with trees attached; however, a walk without immediate
+  reversals cannot enter a tree from $C_i$ and return to $C_i$. Since
+  $z_6=7\le 12$, $z_8=3\le 10$, and $z_{10}=1\le 8$, we again have
+  $g_i\ge 18-s_i\ge z_{s_i} = (z_{s_i}+z_{s_{i+1}})/2$.
+\end{itemize}
+Summing $e_i+g_i$ cyclically around $W$ yields
+$d = \sum_{i=1}^k (e_i+g_i) \ge \sum_{i=1}^k (e_i + (z_{s_i}+z_{s_{i+1}})/2)
+= \sum_{i=1}^k (e_i+z_{s_i})$, proving~\eqref{eq:footprint} even when $W$
+repeats vertices.
+\end{proof}
+
+\begin{lemma}[Short-Cycle Charge Lower Bound]\label{lem:short}
+For every short cycle $C$ of length $s\in\{6,8,10\}$ partitioned into $b_C$
+segments of positive integer lengths $e_1,\dots,e_{b_C}$ summing to $s$,
+\begin{equation}\label{eq:short}
+  \sum_{i=1}^{b_C} c(s,e_i) \;\ge\; 10(12 - s) - 2 b_C.
+\end{equation}
+\end{lemma}
+\begin{proof}
+We check each $s\in\{6,8,10\}$ (covering all $11+22+42=75$ integer partitions):
+\begin{itemize}
+  \item $s=10$: For every $1\le e\le 10$, $c(10,e)+2 = 2e$, so
+  $\sum_i c(10,e_i) + 2b_C = 2\sum_i e_i = 20 = 10(12-10)$.
+  \item $s=8$: For every $1\le e\le 8$, $c(8,e)+2 = 5e$, so
+  $\sum_i c(8,e_i) + 2b_C = 5\sum_i e_i = 40 = 10(12-8)$.
+  \item $s=6$: For every $e\in\{1,2,3,4,6\}$, direct check of
+  Table~\ref{tab:weights} shows $c(6,e)+2\ge 10e$ ($14\ge 10$, $20\ge 20$,
+  $30\ge 30$, $44\ge 40$, $60\ge 60$). Hence if $5$ does not occur among the
+  parts $e_i$, then $\sum_i c(6,e_i) + 2b_C \ge 10\sum_i e_i = 60 = 10(12-6)$.
+  If $5$ occurs, the unique partition of $6$ containing $5$ is $(5,1)$, for
+  which $c(6,5)+c(6,1)+2\cdot 2 = 47+12+4 = 63 \ge 60$. \qedhere
+\end{itemize}
+\end{proof}
+
+\begin{lemma}[Long-Walk Charge Upper Bound]\label{lem:long}
+For every long closed sector walk $W$ of even length $d\ge 12$,
+\begin{equation}\label{eq:long}
+  \sum_{(s,e)\in W} c(s,e) \;\le\; 10(d - 12).
+\end{equation}
+\end{lemma}
+\begin{proof}
+We separate the walk lengths into the following cases.
+\begin{enumerate}
+  \item \emph{$d=12$:} By Table~\ref{tab:caps}, the only permitted segment on a
+  $12$-cycle is $(10,1)$, which has $c(10,1)=0$. Thus $\sum_W c = 0 = 10(12-12)$.
+  \item \emph{Exclusion of $(6,6)$ on $d=18$:} Suppose a whole $6$-cycle $C$
+  forms a single segment $(6,6)$ on a closed walk $W$ of length $18$. The
+  remaining $12$ steps of $W$ leave the unique branch vertex $v$ of $C$ and
+  return to $v$. By the self-return bound $g'\ge 18-6=12$ in the proof of
+  Lemma~\ref{lem:footprint}, the interior of these $12$ steps does not meet
+  $V(C)$. If those $12$ steps repeat an edge, then $C$ together with those
+  steps spans at most $6+11=17$ edges, forcing a tree excursion impossible
+  without immediate reversals. Otherwise the $12$ steps form a closed trail of
+  $12$ distinct edges whose support has at most one cycle (again by $n\le 16$
+  if it contained two cycles, since $12$ edges have at most $11$ vertices in
+  any bicyclic subgraph) and hence is a simple $12$-cycle meeting $C$ only at
+  $v$, giving the forbidden dumbbell $\DB(6,12,0)$ in Table~\ref{tab:dal2026}.
+  \item \emph{$d\in\{14,16,18,20\}$:} By Lemma~\ref{lem:footprint}, the multiset
+  of valid segments on $W$ has total footprint $\sum q(s,e)\le d$, where
+  validity enforces $1\le e\le \max_e(d,s)$ (with $\max_e(d,s)=s$ for $d\ge 18$)
+  and excludes $(6,6)$ at $d=18$. Define the integer potential function
+  $\mathrm{dp}(d,q)$ for $0\le q\le d$ by Table~\ref{tab:dp}. Direct finite
+  inspection verifies that for each $d\in\{14,16,18,20\}$:
+  \begin{enumerate}
+    \item[\emph{(i)}] $\mathrm{dp}(d,0)=0$ and $\mathrm{dp}(d,q)\le \mathrm{dp}(d,q+1)$
+    for all $0\le q<d$;
+    \item[\emph{(ii)}] $\mathrm{dp}(d,q)+c(s,e)\le \mathrm{dp}(d,q+q(s,e))$
+    for every valid segment $(s,e)$ and every $0\le q\le d-q(s,e)$;
+    \item[\emph{(iii)}] $\mathrm{dp}(d,d)\le 10(d-12)$, specifically
+    $\mathrm{dp}(14,14)=20\le 20$, $\mathrm{dp}(16,16)=36\le 40$,
+    $\mathrm{dp}(18,18)=60\le 60$, and $\mathrm{dp}(20,20)=76\le 80$.
+  \end{enumerate}
+  By induction on the number of segments on $W$,
+  $\sum_{(s,e)\in W} c(s,e)\le \mathrm{dp}\bigl(d,\sum_W q\bigr)\le \mathrm{dp}(d,d)\le 10(d-12)$.
+  (This exact inductive argument is kernel-checked in Lean~4 as
+  \code{long_walk_dp_case} via \code{dp_cert_14}--\code{dp_cert_20}.)
+  \item \emph{$d\ge 22$:} Across all $24$ segment pairs $(s,e)$ with
+  $s\in\{6,8,10\}$ and $1\le e\le s$, the maximum charge-to-footprint ratio is
+  \[
+    \max_{s,e}\frac{c(s,e)}{q(s,e)} \;=\; \frac{c(6,6)}{q(6,6)} \;=\; \frac{58}{13}
+    \;\approx\; 4.461538,
+  \]
+  verified by $13\,c(s,e)\le 58(e+z_s)$ for every $(s,e)$ (the runner-up is
+  $c(6,5)/q(6,5)=47/12\approx 3.917$, followed by
+  $c(6,4)/q(6,4)=42/11\approx 3.818$ and
+  $c(8,8)/q(8,8)=38/11\approx 3.455$). Since $d\ge 22$ gives
+  $58d\le 130(d-12)$ (as $72d\ge 1584 > 1560$), Lemma~\ref{lem:footprint}
+  yields
+  \[
+    13 \sum_{(s,e)\in W} c(s,e) \;\le\; 58 \sum_{(s,e)\in W} q(s,e) \;\le\; 58 d \;\le\; 130(d-12),
+  \]
+  and dividing by $13$ gives~\eqref{eq:long}. \qedhere
+\end{enumerate}
+\end{proof}
+
+\begin{table}[t]
+\centering
+\caption{Certified superadditive monotone knapsack potentials $\mathrm{dp}(d,q)$ for Lemma~\ref{lem:long} ($d\in\{14,16,18,20\}$), matching \code{dpBound} in \code{ConwayThrackle29_24.lean}.}
+\label{tab:dp}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}r*{21}{r}@{}}
+\toprule
+$d \backslash q$ & $0$ & $1$ & $2$ & $3$ & $4$ & $5$ & $6$ & $7$ & $8$ & $9$ & $10$ & $11$ & $12$ & $13$ & $14$ & $15$ & $16$ & $17$ & $18$ & $19$ & $20$ \\
+\midrule
+$14$ & $0$ & $0$ & $0$ & $2$ & $4$ & $8$ & $8$ & $8$ & $12$ & $12$ & $16$ & $16$ & $16$ & $20$ & $20$ & -- & -- & -- & -- & -- & -- \\
+$16$ & $0$ & $0$ & $0$ & $2$ & $4$ & $8$ & $13$ & $18$ & $18$ & $18$ & $20$ & $22$ & $26$ & $31$ & $36$ & $36$ & $36$ & -- & -- & -- & -- \\
+$18$ & $0$ & $0$ & $0$ & $2$ & $4$ & $8$ & $13$ & $18$ & $23$ & $28$ & $33$ & $42$ & $47$ & $47$ & $47$ & $49$ & $51$ & $55$ & $60$ & -- & -- \\
+$20$ & $0$ & $0$ & $0$ & $2$ & $4$ & $8$ & $13$ & $18$ & $23$ & $28$ & $33$ & $42$ & $47$ & $58$ & $58$ & $58$ & $60$ & $62$ & $66$ & $71$ & $76$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{remark}[Elimination of the two-segment geometric lemma of~\cite{Gu2026}]
+Because Theorem~\ref{thm:sat} certifies $\Th(3,5,11)$ and thereby lowers
+$\max_e(16,8)$ from $5$ to $4$, the segment $(8,5)$ no longer occurs on any
+$16$-cycle. Consequently, Lemma~\ref{lem:long} uses only the pure additive
+footprint bound~\eqref{eq:footprint} and requires no auxiliary geometric
+exclusion of two $(8,5)$ segments on a $16$-cycle, yielding a uniform
+dynamic-programming certificate that formalizes cleanly in Lean~4.
+\end{remark}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+Consider first a connected leaf-free planar thrackle $G$ with $m>n$. Every
+segment of a short cycle appears once on the left-hand side of~\eqref{eq:short}
+and once on the left-hand side of~\eqref{eq:long}. Summing~\eqref{eq:short}
+over all short cycles and subtracting the sum of~\eqref{eq:long} over all long
+walks cancels the total segment charge $\sum c(s,e)$ and gives
+\[
+  120f - 20m \;=\; \sum_{W} 10(12 - |W|) \;\le\; 2b \;\le\; 4(m - n),
+\]
+where the last step uses~\eqref{eq:branch} and the middle identity uses
+$\sum_W |W| = 2m$. Substituting the parity-Euler bound $f\ge m-n+\chi$ from
+Lemma~\ref{lem:euler} gives
+\[
+  120(m - n + \chi) - 20m \;\le\; 4m - 4n
+  \quad\Longleftrightarrow\quad
+  96m + 120\chi \;\le\; 116n,
+\]
+and dividing by $4$ yields $24m + 30\chi \le 29n$, i.e.\ $24m\le 29n-30$
+($\chi=1$) and $24m\le 29n-60$ when $G$ is bipartite ($\chi=2$).
+
+Restoring a deleted leaf together with its incident edge increments both $n$
+and $m$ by $1$, increasing $29n - 24m$ by $5>0$; hence the same inequalities
+hold for every connected planar thrackle with $m>n$.
+
+Now let $G$ be an arbitrary (possibly disconnected) finite simple planar
+thrackle with $n\ge 1$ vertices and $m$ edges. If $m\le n$, then
+$29n - 24m \ge 5n$, which is at least $30$ for $n\ge 6$, at least $60$ for
+$n\ge 12$, and nonnegative for all $n\ge 1$. If $m>n$, then at least one
+connected component $H_1$ satisfies $m_1>n_1$, so $24m_1+30\chi\le 29n_1$ holds
+for $H_1$ (with $\chi=2$ if $G$, hence $H_1$, is bipartite). Every other
+connected component $H_j$ satisfies either $m_j\le n_j$ (whence
+$24m_j\le 29n_j$) or $m_j>n_j$ (whence $24m_j+30\chi\le 29n_j\implies
+24m_j\le 29n_j$). Summing over all components gives $24m+30\chi\le 29n$, and
+hence $24m\le 29n$ for all $n\ge 1$. Dividing by $24n$ establishes
+$C_{78}\le 29/24$.
+\end{proof}
+
+\section{Extremal barriers (Proof of Theorem~\ref{thm:barrier})}\label{sec:barriers}
+
+Why was it impossible within the sector-walk discharging relaxation to improve
+$28/23$~\cite{Gu2026} simply by adding Daley's already-certified $\DB(10,10,0)$
+and re-optimizing the discharging weights? In our linear-programming exploration of the segment-charge system
+with target walk length $L=12$ and branch penalty ratio $r=\beta/\alpha$,
+minimizing $1 + 2/(L-2-2r)$ over all obstructions on $n\le 18$ vertices plus
+$\DB(10,10,0)$ remained strictly pinned at $r=2/5$ ($28/23$) by two active dual
+constraints: $c(10,2)\le 0$ (from a $12$-cycle sharing $2$ edges with a
+$10$-cycle) and $5c(10,2)+5r\ge 2$ (from a $10$-cycle split into five
+length-$2$ segments). Dualizing this tight configuration yields an explicit
+infinite family of spherical planar maps realizing this limiting slope.
+
+\begin{lemma}[Blow-Up Euler Identity]\label{lem:blowup}
+Let $H=(V_H,E_H,F_H)$ be a $5$-regular cellular map on a closed surface of
+Euler characteristic $\chi\in\{1,2\}$ whose faces have degrees in $\{3,4\}$,
+equipped with positive integer edge weights $\ell:E_H\to\Z_{\ge 1}$ satisfying
+\begin{equation}\label{eq:face-weight}
+  \sum_{e\in\partial f}\ell(e) \;=\; 12 - 2\deg(f)
+  \qquad\text{for every } f\in F_H.
+\end{equation}
+Form a graph $G$ by replacing each $5$-valent vertex $v\in V_H$ with a
+$10$-cycle $C_v$ of five length-$2$ segments (attaching the five incident edges
+of $v$ to the five branch vertices of $C_v$ in the cyclic rotation of $H$) and
+subdividing each edge $e\in E_H$ into a bridge path of length $\ell(e)$. Then
+$G$ embeds on the same surface with all faces of lengths $10$ and $12$, and
+satisfies
+\[
+  n(G) = \tfrac{23}{2}V_H + 6\chi,\qquad
+  m(G) = 14V_H + 6\chi,\qquad
+  23\,m(G) = 28\,n(G) - 30\chi.
+\]
+\end{lemma}
+\begin{proof}
+Since $H$ is $5$-regular, $2E_H = 5V_H$, so Euler's formula gives
+$F_H = E_H - V_H + \chi = \frac{3}{2}V_H + \chi$. Summing~\eqref{eq:face-weight}
+over all faces $f\in F_H$ counts every edge twice:
+\[
+  2\sum_{e\in E_H}\ell(e) \;=\; \sum_{f\in F_H}\bigl(12 - 2\deg(f)\bigr)
+  \;=\; 12F_H - 4E_H \;=\; 12\bigl(\tfrac{3}{2}V_H+\chi\bigr) - 10V_H
+  \;=\; 8V_H + 12\chi,
+\]
+so $S:=\sum_{e\in E_H}\ell(e) = 4V_H + 6\chi$. Every blown-up vertex $C_v$
+contributes $10$ vertices and $10$ edges, while subdividing $e\in E_H$ into a
+path of length $\ell(e)$ adds $\ell(e)-1$ internal degree-$2$ vertices and
+$\ell(e)$ edges. Thus
+\[
+  m(G) = 10V_H + S = 14V_H + 6\chi,\qquad
+  n(G) = 10V_H + S - E_H = \tfrac{23}{2}V_H + 6\chi,
+\]
+and $23m(G) + 30\chi = (322V_H + 138\chi) + 30\chi = 322V_H + 168\chi = 28n(G)$.
+Every original face $f\in F_H$ becomes a face of $G$ of length
+$2\deg(f) + \sum_{e\in\partial f}\ell(e) = 12$.
+\end{proof}
+
+\paragraph{Exact scope of the barrier classes and parity-map witness.}
+These barriers concern finite connected bipartite subcubic planar graphs
+of minimum degree $2$ and girth at least $6$, with the all-twisted sector
+construction: its walks have even length, total length $2m$, no immediate
+edge reversals, and $f\ge m-n+2$. In part~(i) exclude every bicycle on
+at most $18$ vertices and $\DB(10,10,0)$; in part~(ii) exclude every
+bicycle on at most $20$ vertices. Reversing the rotations at every vertex
+of one bipartition of a spherical embedding gives the required sector
+system, with $f=m-n+2$.
+The families below belong to these relaxed classes and have densities
+tending to $28/23$ and $6/5$, respectively. Hence no inequality
+$m\le cn+A$, with fixed $A$ and $c$ below the corresponding limit,
+follows from these relaxed hypotheses alone. This makes no impossibility
+claim about arguments using additional necessary conditions of thrackle
+drawings.
+
+\begin{proof}[Proof of Theorem~\ref{thm:barrier}]
+\emph{Part (i).} For any integer $k\ge 2$, let $Q_k$ be the planar
+quadrangulation on $S^2$ given by the surface of a $1\times 1\times k$ stack of
+unit cubes: $Q_k$ has $4k+2$ square faces ($4k$ side squares plus top and
+bottom cap squares), $4k+4$ vertices ($8$ degree-$3$ corners on the two cap
+squares and $4(k-1)$ degree-$4$ interior vertices), and $8k+4$ edges. Construct
+the chiral planar \emph{snub} $H_k$ of $Q_k$ as follows:
+\begin{itemize}
+  \item The vertices of $H_k$ are the $4(4k+2)=16k+8$ corners $(f,i)$ of the
+  square faces of $Q_k$.
+  \item Each face $f$ of $Q_k$ produces a $4$-cycle (\emph{face-square}) on its
+  $4$ corners; each vertex $v$ of $Q_k$ produces a cycle (\emph{vertex-polygon})
+  on the corners incident to $v$ in cyclic order (a triangle at each of the $8$
+  cap corners, and a square at each of the $4(k-1)$ interior vertices).
+  \item Each edge $e$ of $Q_k$ separates two opposite face-square edges forming
+  a $4$-gon $(c_1,c_2,c_3,c_4)$ whose other two sides $(c_4,c_1)$ and
+  $(c_2,c_3)$ lie on the two endpoint vertex-polygons; adding the chiral
+  diagonal $(c_1,c_3)$ splits this $4$-gon into two \emph{edge-triangles}
+  $(c_1,c_2,c_3)$ and $(c_3,c_4,c_1)$.
+\end{itemize}
+Orient all original square faces coherently, and take $(c_1,c_2)$
+in the induced direction on one face. The opposite face then induces
+$(c_3,c_4)$. Each corner starts exactly one directed face edge and
+therefore receives exactly one diagonal.
+Thus $H_k$ is a simple $5$-regular planar map on $S^2$ with
+$V(H_k)=16k+8$, $E(H_k)=40k+20$, and $F(H_k)=24k+14$ ($8k-2$ squares and
+$16k+16$ triangles; its interior layers coincide with the snub square tiling
+$(3.3.4.3.4)$). Assign integer weights $\ell(e)\in\{1,2,3,4\}$ to $E(H_k)$:
+\begin{enumerate}
+  \item Every face-square edge and every interior vertex-square edge gets
+  $\ell=1$.
+  \item For every edge of $Q_k$ incident to at least one degree-$4$ vertex
+  (all vertical and interior horizontal edges), set the two vertex-polygon
+  edges to $\ell=1$ and the snub diagonal to $\ell=4$; each resulting
+  edge-triangle has weights $(1,1,4)$ summing to $6$.
+  \item Around the top cap $4$-cycle (edges indexed cyclically by
+  $j\in\{0,1,2,3\}$) and identically around the bottom cap $4$-cycle, set the
+  snub diagonal weight to $d_j:=3$ for even $j$ and $d_j:=2$ for odd $j$, and
+  set the two adjacent corner-triangle edges to $5-d_j$ ($2$ for even $j$, $3$
+  for odd $j$).
+\end{enumerate}
+Every square of $H_k$ has weight sum $1+1+1+1=4=12-2\cdot 4$; every interior
+edge-triangle has $1+1+4=6=12-2\cdot 3$; every cap edge-triangle has
+$1+(5-d_j)+d_j=6$; and every corner-triangle touches one vertical edge
+(weight~$1$), one even cap edge (weight~$2$), and one odd cap edge (weight~$3$),
+summing to $1+2+3=6$. Applying Lemma~\ref{lem:blowup} ($\chi=2$) yields a
+finite $2$-connected, subcubic ($\Delta=3$), planar graph $G_k$ on $S^2$ with
+\[
+  n(G_k) = \tfrac{23}{2}(16k+8)+12 = 184k + 104,\qquad
+  m(G_k) = 14(16k+8)+12 = 224k + 124,
+\]
+and $23m(G_k)=28n(G_k)-60$. Because $G_k$ is planar with all faces of even
+length ($10$ or $12$), $G_k$ is bipartite. For $2$-connectivity,
+note that each edge of $H_k$ belongs to a cycle. Deleting any one
+vertex of $G_k$ leaves each blown-up cycle connected after deletion,
+interrupts at most one bridge path and leaves any remaining pieces
+of that path attached. Thus the remainder is connected.
+(Setting $\ell\equiv 2$ on the
+icosahedron gives $(V_H,n,m)=(12,150,180)$, and setting weights
+$1,2,3$ on face-squares, corner-triangles, and diagonals of the snub cube gives
+$(V_H,n,m)=(24,288,348)$.)
+
+We now prove that \emph{every cycle in $G_k$ of length at most $12$ is facial},
+and hence that $G_k$ has girth~$10$ and contains no bicyclic subgraph on fewer
+than $20$ edges. Let $C\subseteq G_k$ be a simple cycle not equal to one of the
+$V_H$ blown-up $10$-cycles. Contracting each blown-up $10$-cycle maps $C$ to a
+closed trail in the simple graph $H_k$ visiting $r\ge 3$ distinct vertices of
+$H_k$ (a $2$-vertex closed trail is impossible since $H_k$ has no parallel
+edges). Within each visited blown-up $10$-cycle, $C$ uses one or more disjoint
+arcs between distinct branch vertices. Each has length in
+$\{2,4,6,8\}$, hence at least $2$. If $t$ is the number of bridge
+traversals, then $|C|\ge 3t\ge 3r$. For $r=3$ or $r=4$, a closed
+trail in a simple graph on these $r$ visited vertices is a simple
+$r$-cycle. In the cases $|C|\le 12$ considered below, the bridge-weight
+and arc-length bounds force all interior arcs to have length $2$.
+\begin{itemize}
+  \item If $r\ge 5$, then $|C|\ge r\cdot 2 + r\cdot 1 = 3r\ge 15$, so
+  $|C|\ge 16$ (as $G_k$ is bipartite).
+  \item If $r=4$, then $|C|\le 12$ forces all four interior arcs to have length
+  $2$ and all four bridges to have weight $1$. Every weight-$1$ edge in $H_k$
+  lies on a face-square, an interior vertex-square, or is the unique weight-$1$
+edge of a corner-triangle. A weight-$1$ step changes either
+the face or the vertex of a corner $(f,v)$, never both. A mixed
+$4$-cycle must use two steps of each type, alternating, since two
+successive steps of one type would otherwise have to reverse one
+another. Thus a cycle of one type is a facial square and
+a mixed cycle is the $4$-gon about one edge of $Q_k$, with a
+weight-$4$ diagonal $(c_1,c_3)$. In the mixed case, at both $c_1$ and
+  $c_3$ the diagonal separates the two weight-$1$ edges in the cyclic rotation,
+  forcing two interior $10$-cycle arcs of length at least $4$ (in $\{4,6\}$) and
+  hence $|C|\ge 4+2\cdot 4+2\cdot 2=16>12$.
+  \item If $r=3$, the three bridges form a triangle in $H_k$.
+  If exactly two corners belong to the same face-square, the third
+  face shares just one original edge with that face, so these corners
+  form an edge-triangle. Three corners in one square are impossible.
+  If the three faces are distinct, the two shared original edges
+  incident with each face must meet at its participating corner.
+  The three pairwise shared edges either lie at one vertex of degree
+  three or form a triangle in $Q_k$, the latter impossible by
+  bipartiteness. Indeed, three distinct incident edges that are
+  pairwise consecutive at a common vertex exhaust its rotation.
+  This leaves a corner-triangle. Both types have weight sum $6$,
+  forcing all three arcs in $G_k$ to have length $2$. Thus the
+  resulting $12$-cycle is facial.
+\end{itemize}
+Thus $G_k$ has girth~$10$, and its cycles of length $\le 12$ are precisely the
+$V_H$ pairwise vertex-disjoint $10$-faces and the $F_H$ facial $12$-cycles.
+
+Now let $B\subseteq G_k$ be any minimal bicyclic subgraph ($\delta(B)\ge 2$,
+$m(B)=n(B)+1$). Since $\Delta(B)\le\Delta(G_k)=3$, $B$ has no degree-$4$ vertex
+and cannot be a figure-eight $\DB(c_1,c_2,0)$. If $B\cong \DB(c_1,c_2,\ell)$
+with $\ell\ge 1$, girth~$10$ yields $m(B)=c_1+c_2+\ell\ge 21$ ($n(B)\ge 20$).
+Suppose finally that $B\cong\Th(a,b,c)$ with $m(B)\le 19$, and let
+$10\le c_1\le c_2\le c_3$ be the even lengths of its three cycles, so
+$c_1+c_2+c_3=2m(B)\le 38$, forcing $(c_1,c_2)\in\{(10,10),(10,12),(10,14),(12,12)\}$:
+\begin{itemize}
+  \item $(10,10)$ is impossible because all $10$-cycles in $G_k$ are pairwise
+  vertex-disjoint.
+  \item $(10,12)$: $C_1$ is a $10$-face and $C_2$ is a $12$-face, which share
+  at most one length-$2$ segment of $C_1$, so $a\le 2$ and
+  $m(B)=10+12-a\ge 20$, contradiction.
+  \item $(10,14)$: $C_1$ is a $10$-face. The third cycle has length $c_3\ge 14$, so
+  $a=(10+14-c_3)/2\le 5$. The shared path on the $10$-face has even
+  length because its endpoints are branch vertices. Hence $a\le 4$, and
+  $m(B)=10+14-a\ge 20$, contradiction.
+  \item $(12,12)$: $C_1$ and $C_2$ are two distinct $12$-faces. Because every
+  edge of a $10$-face lies on one $10$-face and one $12$-face, two $12$-faces
+  share at most one bridge of length $\ell(e)\le 4$, so $a\le 4$ and
+  $m(B)=12+12-a\ge 20$, contradiction.
+\end{itemize}
+Hence every minimal bicyclic subgraph of $G_k$ has $m(B)\ge 20$ ($n(B)\ge 19$).
+Taking adjacent $10$- and $12$-faces yields $\Th(2,8,10)$, taking two
+$12$-faces sharing a weight-$4$ diagonal yields $\Th(4,8,8)$, and taking two
+$10$-faces joined by a weight-$1$ bridge yields $\DB(10,10,1)$. Because $G_k$ belongs to the part~(i) relaxed class (with $f=m-n+2$ witnessed by
+reversing rotations on one bipartition), avoids all $n\le 18$ bicycles and
+$\DB(10,10,0)$, and satisfies $23m(G_k)=28n(G_k)-60$, any fixed $c<28/23$ and
+$A$ are violated by $G_k$ for sufficiently large~$k$.
+
+\emph{Part (ii).} For any cellular map on $S^2$ whose faces are all $12$-cycles,
+$2m=12f$ and $n-m+f=2$ give $5m=6n-12$. Consider a finite $k\times k$ ($k\ge 2$)
+hexagonal grid patch in the plane (having $k^2$ hexagonal interior faces,
+$2k^2+O(k)$ vertices, and $3k^2+O(k)$ edges) and subdivide every edge once into a
+path of length~$2$. The resulting finite $2$-connected, bipartite, subcubic
+planar graph on $S^2$ has $n=5k^2+O(k)$ vertices, $m=6k^2+O(k)$ edges, hence
+$m/n = 6/5 - O(1/k)\to 6/5$, and girth~$12$.
+Every cycle length is divisible by four because the original grid
+is bipartite. In a theta with at most $21$ edges the three cycle
+lengths sum to at most $42$, so the shortest two must both equal
+$12$ (otherwise the sum is at least $12+16+16$).
+They come from two hexagons sharing at most one original edge,
+so their union already has at least $12+12-2=22$ edges. Thus
+every minimal bicyclic subgraph has at least $21$ vertices
+and $22$ edges (the smallest being $\Th(2,10,10)$ from two adjacent $12$-faces;
+any dumbbell has at least $12+12+2=26$ edges since $\Delta=3$). Thus this
+infinite family belongs to the part~(ii) relaxed class and avoids every bicyclic
+graph on $n\le 20$ vertices, violating $m\le cn+A$ for sufficiently large~$k$
+whenever $c<6/5$ and $A$ is fixed. (Similarly, use the standard direction
+coloring of the hexagonal grid: parallel edges have the same color. Every
+hexagon then has cyclic colors $1,2,3,1,2,3$. Replacing the three color classes
+by paths of lengths $(1,2,3)$ gives facial length $12$ and density tending to
+$6/5$, with minimal bicycles $\Th(3,9,9)$ at $(20,21)$, $\Th(2,10,10)$ at
+$(21,22)$, and $\Th(1,11,11)$ at $(22,23)$; because $\Th(3,9,9)$ has $20$
+vertices, this variant does not replace the once-subdivided grid as the
+$n\le 20$ avoidance witness.)
+\end{proof}
+
+
+
+\section{SAT encoding, symmetry soundness, and RUP certification (Proof of Theorem~\ref{thm:sat})}\label{sec:sat}
+
+\subsection{Exact 4-edge combinatorial-map SAT encoding}\label{sec:encoding}
+
+Discard isolated vertices and separate multiple crossings as in
+Section~\ref{sec:walks}. Fix an orientation $e=(u_e\to v_e)$ of each edge.
+A thrackle drawing on $S^2$ then induces a connected planar combinatorial map
+$M(G)$ (with vertices $V(G)$ plus one degree-$4$ crossing vertex for every
+non-adjacent edge pair) determined up to sphere isotopy by three families of
+Boolean variables~\cite{Dal2026}:
+\begin{enumerate}
+  \item $\mathrm{before}(e,f,g)$ ($f<g$ non-adjacent to $e$): true iff $e$
+  crosses $f$ before $g$ along $u_e\to v_e$;
+  \item $\mathrm{sign}(e,f)$ ($e<f$ non-adjacent): true iff the
+  counterclockwise cyclic order of outgoing darts at the crossing of $e$ and
+  $f$ is $(e_{\mathrm{fwd}}, f_{\mathrm{bwd}}, e_{\mathrm{bwd}}, f_{\mathrm{fwd}})$;
+  \item $\mathrm{vrot}(v,e_1,e_2)$ ($e_1<e_2$ in $E(v)\setminus\{e_{\mathrm{ref}}(v)\}$
+  for $\deg(v)\ge 3$): true iff $e_1$ precedes $e_2$ in the counterclockwise
+  rotation at $v$ opened immediately after its lowest-indexed incident edge
+  $e_{\mathrm{ref}}(v)$.
+\end{enumerate}
+Transitivity clauses enforce strict linear orders on $\mathrm{before}(e,\cdot,\cdot)$
+and $\mathrm{vrot}(v,\cdot,\cdot)$. Because restricting any planar thrackle
+drawing on $S^2$ to any $4$-edge subset $S\subseteq E(G)$ preserves genus~$0$
+($\chi(M(S))=2$), the restriction to any four edges must satisfy
+the genus-$0$ clauses for its isomorphism type. Across the $11$ types there
+are $88{,}398$ transitive states and $17{,}270$ genus-$0$ states. The table lists
+$5{,}949$ prime implicates. We use the exact deterministic table
+\code{Dal2026_laws_4edge.json} (SHA-256
+\code{2ae9ef5721a65ceb31694ea025362db3b5c15094af711a100148a5568d400b17},
+byte-for-byte identical to~\cite{Dal2026} commit \code{07fa52c}). Soundness for
+non-thrackleability requires only subgraph heredity on $S^2$; we note that
+Jandhyala~\cite{Jandhyala2026} recently proved that $4$-edge planarity is also
+complete for sphere realizability of signed thrackle data.
+
+For efficiency without enlarging the trusted base, both large templates
+\code{P3_2K2} ($13$ variables, $533$ clauses/instance) and \code{4K2} ($18$
+variables, $5{,}217$ clauses/instance) are separated lazily during incremental
+CEGAR search via compiled lookup-table scanning, shrinking the base CNF by
+$\sim 18\times$. Every violated clause added during search is recorded as an
+explicit index pair \code{[inst_idx, cl_idx]} into \code{Dal2026_laws_4edge.json}
+(stored in \code{*.p32.json} and \code{*.4k2.json}), after which CaDiCaL~1.9.5
+generates a fresh static RUP proof from the resulting CNF. Our zero-SAT-solver
+replayer \code{replay_tier_a.py} rebuilds every DIMACS CNF from scratch from
+\code{Dal2026_laws_4edge.json} and the audited index pairs, verifying that
+every clause is a legitimate $4$-edge genus-$0$ consequence.
+
+\subsection{Cairns--Nikolayevsky parity hub law}\label{sec:hublaw}
+
+\begin{lemma}[Parity Hub Law for Bipartite Theta Graphs]\label{lem:hublaw}
+Let $G=\Th(a,b,c)$ be a bipartite theta graph with degree-$3$ hubs $0$ and $1$
+joined by three internally vertex-disjoint paths $P_0,P_1,P_2$ of lengths
+$a,b,c$ (all odd or all even). Let $r_0,r_1\in\{\mathrm{true},\mathrm{false}\}$
+denote the hub cyclic orientation bits ($\mathrm{true}$ if the counterclockwise
+order of the incident edges of $(P_0,P_1,P_2)$ is $(P_0,P_1,P_2)$, and
+$\mathrm{false}$ if $(P_0,P_2,P_1)$). In any planar thrackle drawing of $G$,
+\[
+  a,b,c \text{ odd} \;\Longrightarrow\; r_0 = r_1,
+  \qquad
+  a,b,c \text{ even} \;\Longrightarrow\; r_0 \neq r_1.
+\]
+\end{lemma}
+\begin{proof}
+Because $G$ is connected, leaf-free, and bipartite with $m-n=1$,
+Lemma~\ref{lem:euler} ($\chi=2$) requires $f\ge m-n+2=3$ closed sector walks.
+Suppressing internal degree-$2$ vertices along each path $P_k$ ($k\in\{0,1,2\}$)
+reduces the sector pairing to a $2$-regular graph on the six hub sectors
+(three at hub~$0$ and three at hub~$1$). Along a single edge, left-at-start
+pairs with right-at-end and right-at-start pairs with left-at-end; iterating
+over $L$ edges preserves left/right when $L$ is even and swaps left/right when
+$L$ is odd. Relative to counterclockwise numbering at both hubs, arriving at
+hub~$1$ reverses travel direction, so an odd-length path links
+$\mathrm{left}_0(P_k)\leftrightarrow\mathrm{left}_1(P_k)$ and
+$\mathrm{right}_0(P_k)\leftrightarrow\mathrm{right}_1(P_k)$, whereas an
+even-length path crosses
+$\mathrm{left}_0(P_k)\leftrightarrow\mathrm{right}_1(P_k)$ and
+$\mathrm{right}_0(P_k)\leftrightarrow\mathrm{left}_1(P_k)$. Checking all eight
+combinations of $(\mathrm{parity}, r_0, r_1)$ shows that the pairing yields
+$f=3$ disjoint cycles when $(a,b,c\text{ odd},\ r_0=r_1)$ or
+$(a,b,c\text{ even},\ r_0\neq r_1)$, and a single $6$-sector cycle ($f=1<3$)
+in all four remaining cases (kernel-verified in Lean~4 as
+\code{theta_hub_parity_law}).
+\end{proof}
+
+\subsection{Soundness of the three exhaustive cube partitions and SAT controls}\label{sec:cubing}
+
+Let $R$ denote sphere reflection, which reverses every $\mathrm{vrot}$ and
+$\mathrm{sign}$ bit while preserving every $\mathrm{before}$ bit. In every
+cube builder below, we disable the default ambient reflection unit
+(\code{use_symmetry=False}) and apply $\Aut(G)\times\langle R\rangle$
+explicitly once to prevent double-breaking. Edges of $\Th(a,b,c)$ follow the
+canonical ordering of \code{Dal2026_thrackle_encoder.py}: path $P_0$ uses edges
+$0,\dots,a-1$, path $P_1$ uses $a,\dots,a+b-1$, and path $P_2$ uses
+$a+b,\dots,a+b+c-1$, all directed from hub~$0$ to hub~$1$.
+
+\begin{enumerate}
+  \item \textbf{$\Th(3,3,13)$ ($n=18, m=19$; $24$ exhaustive cubes):}
+  The unique $6$-cycle $C_6=P_0\cup P_1$ admits exactly $16$ solutions to the
+  $4$-edge genus-$0$ equations (all $16$ are globally genus-$0$ thrackle maps).
+  The group $\Aut(\Th(3,3,13))\times\langle R\rangle\cong \Z_2^3$ (generated by
+  swapping $P_0\leftrightarrow P_1$, swapping hubs $0\leftrightarrow 1$ while
+  reversing all three paths, and sphere reflection $R$) acts on these $16$
+  combinatorial maps of $C_6$ and partitions them into exactly $3$ orbits of
+  sizes $4+4+8=16$. Fixing one canonical representative per orbit (fixing all
+  $27$ induced $C_6$ variables on $P_0\cup P_1$) covers every planar thrackle
+  drawing of $\Th(3,3,13)$ up to $\Aut(\Th(3,3,13))\times\langle R\rangle$.
+  Within each orbit, we branch exhaustively on $r_0\in\{0,1\}$ (forcing
+  $r_1=r_0$ by Lemma~\ref{lem:hublaw}) and on the two crossing signs
+  $(\mathrm{sign}(1,10),\mathrm{sign}(4,14))\in\{0,1\}^2$, producing
+  $3\times 2\times 4 = 24$ exhaustive cubes.
+  \emph{SAT control:} Deleting edge $e_{12}$ yields a thrackleable unicyclic
+  graph preserving all three $C_6$ orbits; all $3$ orbits tested SAT with
+  global genus~$0$ ($V=151, E=284, F=135$).
+
+  \item \textbf{$\Th(3,5,11)$ ($n=18, m=19$; $32$ exhaustive cubes):}
+  Applying sphere reflection $R$ fixes $r_0=\mathrm{true}$, and
+  Lemma~\ref{lem:hublaw} forces $r_1=\mathrm{true}$. Consider the pure
+  hub-swap automorphism $\sigma_{\mathrm{hub}}\in\Aut(\Th(3,5,11))$ exchanging
+  hubs $0\leftrightarrow 1$ and reversing all three paths. This relabelling
+  keeps the sphere orientation fixed and sends each path $P_k$ to itself.
+  It exchanges $(r_0,r_1)\mapsto (r_1,r_0)$ and therefore
+  \emph{preserves} $(r_0,r_1)=(\mathrm{true},\mathrm{true})$. On path $P_0$
+  (edges $0,1,2$), $\sigma_{\mathrm{hub}}$ maps edge $0\leftrightarrow 2$ while
+  reversing both edge orientations: the two orientation reversals cancel, while
+  swapping the index order $(0,2)\mapsto (2,0)$ negates $\mathrm{sign}(0,2)$.
+  Hence every thrackle drawing with $(r_0,r_1)=(\mathrm{true},\mathrm{true})$
+  maps under $\langle\sigma_{\mathrm{hub}}\rangle$ to one with
+  $\mathrm{sign}(0,2)=\mathrm{true}$. Branching exhaustively on the $5$
+  crossing signs $\mathrm{sign}(1,5)$, $\mathrm{sign}(1,13)$,
+  $\mathrm{sign}(5,13)$, $\mathrm{sign}(3,11)$, and $\mathrm{sign}(6,15)$ gives
+  $2^5=32$ exhaustive cubes.
+  \emph{SAT control:} Deleting edge $e_{13}$ (the midpoint of $P_2$, fixed by
+  $\sigma_{\mathrm{hub}}$) with $r_0=r_1=\mathrm{sign}(0,2)=\mathrm{true}$
+  tested SAT with global genus~$0$ ($V=151, E=284, F=135$).
+
+  \item \textbf{$\Th(2,8,10)$ ($n=19, m=20$; $72$ exhaustive canonical cubes):}
+  Applying sphere reflection $R$ fixes $r_0=\mathrm{true}$, and
+  Lemma~\ref{lem:hublaw} forces $r_1=\mathrm{false}$. The orientation-reversing
+  involution $\tau:=\sigma_{\mathrm{hub}}\circ R$ exchanges $r_0\leftrightarrow\neg r_1$
+  and therefore \emph{preserves} $(r_0,r_1)=(\mathrm{true},\mathrm{false})$.
+  On edges, $\sigma_{\mathrm{hub}}$ reverses every edge and sends
+  $(0,1)\mapsto(1,0)$ on $P_0$, $(2,\dots,9)\mapsto(9,\dots,2)$ on $P_1$, and
+  $(10,\dots,19)\mapsto(19,\dots,10)$ on $P_2$. Because both edges in each pair
+  reverse orientation (even parity) while reflection $R$ flips every crossing
+  sign (odd parity), $\tau$ maps the three non-adjacent crossing-sign pairs as
+  \[
+    \mathrm{sign}(0,5)\leftrightarrow -\mathrm{sign}(1,6),\quad
+    \mathrm{sign}(0,14)\leftrightarrow -\mathrm{sign}(1,15),\quad
+    \mathrm{sign}(3,13)\leftrightarrow -\mathrm{sign}(8,16)
+  \]
+  (programmatically verified in \id{replay_tier_a.py}). Writing
+  \[
+    u = \bigl(\mathrm{sign}(0,5),\mathrm{sign}(0,14),\mathrm{sign}(3,13)\bigr),\qquad
+    w = \bigl(-\mathrm{sign}(1,6),-\mathrm{sign}(1,15),-\mathrm{sign}(8,16)\bigr)
+  \]
+  in $\{0,1\}^3$, the involution $\tau$ swaps $u\leftrightarrow w$. Restricting
+  to the canonical domain $u\le_{\mathrm{lex}} w$ retains exactly
+  $\binom{8}{2}+8=36$ of the $64$ pairs $(u,w)$, and splitting each on
+  $\mathrm{sign}(4,12)\in\{0,1\}$ yields $36\times 2 = 72$ exhaustive canonical
+  cubes.
+  \emph{SAT control:} Deleting the $\sigma_{\mathrm{hub}}$-symmetric pair
+  $\{e_{14},e_{15}\}$ from $P_2$ with $r_0=\mathrm{true}$, $r_1=\mathrm{false}$,
+  $u_0=w_0=\mathrm{true}$ tested SAT with global genus~$0$ ($V=151, E=284, F=135$).
+\end{enumerate}
+
+\subsection{Independent zero-SAT-solver backward-core RUP replay}\label{sec:rup}
+
+All $128$ cubes were solved with CaDiCaL~1.9.5 on a single local workstation
+(Apple Silicon Mac Studio, $\le 10$ CPU threads) and verified with the pinned
+zero-dependency C11 backward-core RUP verifier \id{verify_drat_bwd.c}
+(identical to~\cite{Dal2026}, SHA-256
+\texttt{\small 448ded23\allowbreak e95e22c0\allowbreak 5056af18\allowbreak ea5bfd5a\allowbreak 55a88e70\allowbreak 739c62ed\allowbreak 383ae8ca\allowbreak d34b54ac}),
+compiled under strict C11 warnings-as-errors (\code{-std=c11}, \code{-O3},
+\code{-Wall}, \code{-Wextra}, \code{-Werror}, \code{-Wconversion},
+\code{-Wshadow}, \code{-DNDEBUG}), passing all $12/12$ adversarial tests in
+\id{test_verifier_soundness.sh}. During certification,
+\code{verify_drat_bwd} with \code{--emit-core} trims each raw RUP proof to its
+backward-reachable core, and every trimmed proof is then independently replayed
+without PySAT or any SAT solver by \id{replay_tier_a.py}:
+\begin{itemize}
+  \item checks the pinned 64-hex SHA-256 digests of the law table
+  \id{Dal2026_laws_4edge.json} and \id{verify_drat_bwd.c}, and audits cube
+  branch-label coverage across all $128$ manifest entries (for $\Th(3,3,13)$,
+  \id{replay_tier_a.py} checks branch-label coverage; the $16$ spherical $C_6$
+  maps, $\Z_2^3$ symmetry actions, orbit sizes $(4,4,8)$, and all $24$ manifest
+  \id{c6_lits} representatives are independently verified by the standalone
+  standard-library gate \id{verify_c6_orbits.py});
+  \item verifies exact 64-hex SHA-256 digests of every cube's uncompressed
+  \id{.core.drat}, \id{.p32.json}, and \id{.4k2.json};
+  \item rebuilds every DIMACS CNF from scratch from \id{Dal2026_laws_4edge.json}
+  and the audited \id{*.p32.json} and \id{*.4k2.json} indices, checks exact
+  \id{total_clauses}, checks byte-for-byte \id{cnf_sha256} on all $104$
+  \id{static}-mode cubes ($\Th(3,5,11)$ and $\Th(2,8,10)$), and runs a fresh
+  \id{verify_drat_bwd} process confirming \id{VERIFIED_BWD_RUP_OK}, exact
+  \id{total_steps == raw_core_steps} on all $128$ cubes, and exact
+  \id{core_steps == core_replay_steps} on all $104$ \id{static}-mode cubes
+  (and $23/24$ \id{static_fallback} cubes).
+  (On the $24$ cubes of $\Th(3,3,13)$, recorded as
+  \id{proof_mode="static_fallback"}, solving appended learned \id{P3_2K2} and
+  \id{4K2} clauses in interleaved discovery order whereas replay groups
+  \id{P3_2K2} before \id{4K2}. The recorded lists determine a clause
+  multiset but do not record the interleaving. The proof uses the reconstructed
+  CNF directly. All $24$ cubes pass \id{VERIFIED_BWD_RUP_OK} on that CNF.
+  On the single cube
+  \id{Theta_3_3_13_orb1_v1_s10}, canonical clause ordering causes backward
+  marking to visit $20$ fewer core steps than discovery order: $171{,}479$
+  vs.\ $171{,}499$, with identical \id{total_steps} $= 176{,}701$, giving
+  $7{,}501{,}218$ canonical-order vs.\ $7{,}501{,}238$ discovery-order replayed
+  core steps on $\Th(3,3,13)$, and $77{,}841{,}357$ vs.\ $77{,}841{,}377$
+  across all $128$ cubes.)
+\end{itemize}
+Table~\ref{tab:rup} summarizes the complete certification ledger. Because every
+cube in each exhaustive symmetry-reduced partition has a verified RUP
+refutation, Theorem~\ref{thm:sat} follows by Lemma~\ref{lem:hublaw} and
+abstract RUP/orbit soundness (\id{rup_refutation_unsat},
+\id{orbit_cube_unsat}).
+
+\begin{table}[t]
+\centering
+\caption{Complete independent backward-core RUP certification ledger for Theorem~\ref{thm:sat} ($128/128$ cubes independently replayed with \id{replay_tier_a.py} and strict C11 \id{verify_drat_bwd}, canonical replay counts, final column for compressed proofs alone rounded to the nearest decimal MB).}
+\label{tab:rup}
+\scriptsize
+\setlength{\tabcolsep}{3.2pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Graph & Cubes & Raw RUP & Emitted core & Replayed core & \code{P3_2K2} & \code{4K2} & Raw core bytes & \code{xz} (MB) \\
+\midrule
+$\Th(3,3,13)$ & $24/24$ & $16{,}023{,}790$ & $7{,}733{,}219$ & $7{,}501{,}218$ & $878{,}168$ & $281{,}381$ & $2{,}123{,}709{,}745$ & $571$ \\
+$\Th(3,5,11)$ & $32/32$ & $33{,}389{,}243$ & $16{,}580{,}279$ & $16{,}218{,}830$ & $1{,}501{,}411$ & $487{,}280$ & $4{,}443{,}705{,}580$ & $1{,}179$ \\
+$\Th(2,8,10)$ & $72/72$ & $120{,}728{,}639$ & $55{,}518{,}879$ & $54{,}121{,}309$ & $4{,}784{,}620$ & $1{,}554{,}103$ & $15{,}321{,}906{,}984$ & $4{,}219$ \\
+\midrule
+\textbf{Total} & $\mathbf{128/128}$ & $\mathbf{170{,}141{,}672}$ & $\mathbf{79{,}832{,}377}$ & $\mathbf{77{,}841{,}357}$ & $\mathbf{7{,}164{,}199}$ & $\mathbf{2{,}322{,}764}$ & $\mathbf{21{,}889{,}322{,}309}$ & $\mathbf{5{,}969}$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Total solve time across all $128$ cubes was $3\text{h}\,11\text{m}\,29\text{s}$
+wall time ($108{,}130.6$\,s $= 30.0$\,CPU-hours: $5{,}214.0$\,s for
+$\Th(3,3,13)$, $13{,}808.6$\,s for $\Th(3,5,11)$, and $89{,}108.0$\,s for
+$\Th(2,8,10)$).
+
+\section{Formal verification, trust boundary, and reproducibility}\label{sec:verification}
+
+\subsection{Pure-Init Lean 4.34.1 formalization}\label{sec:lean}
+
+To isolate the finite combinatorial, discharging, and logical-soundness core
+from both Mathlib dependencies and external SAT execution, we provide a
+standalone pure-\code{Init} Lean~4.34.1 package in \id{lean_bundle/}
+consisting of \id{ConwayThrackle29_24.lean}, \id{AuditAxioms.lean}, and
+\id{DpAudit.lean}
+(\id{lakefile.toml} enforces \id{-DwarningAsError=true}; zero Mathlib
+dependencies). Both the warning-as-error build and full fresh kernel replays
+pass with exit code~$0$ and zero warnings:
+\begin{quote}\small
+\code{lake --wfail build}\\
+\code{lake env leanchecker -v --fresh ConwayThrackle29_24}\\
+\code{lake env leanchecker -v --fresh AuditAxioms}\\
+\code{python3 -I -S -B ../verify_lean_dp_match.py}
+\end{quote}
+The final command evaluates Lean's \id{dpBound} tables directly via
+\id{lean_bundle/DpAudit.lean} and verifies exact element-by-element equality
+with freshly computed Python DP tables.
+The package contains \textbf{44 audited theorem declarations}, zero occurrences
+of \code{sorry}, \code{admit}, \code{axiom}, \code{unsafe}, or
+\code{native_decide}, and depends solely on subsets of the three standard Lean
+axioms (\code{propext}, \code{Classical.choice}, \code{Quot.sound}; $8$
+declarations depend on no axioms at all). Key kernel-verified theorems in the
+\code{Thrackle29_24} namespace include:
+\begin{itemize}\raggedright
+  \item \id{zParam_pairwise_valid}, \id{zParam_self_return_valid}: gap and
+  self-return validity for $z=(7,3,1)$ (no axioms);
+  \item \id{short_cycle_charge_bound}: Lemma~\ref{lem:short} for all
+  $s\in\{6,8,10\}$ and arbitrary positive segment lists;
+  \item \id{dp_cert_14}--\id{dp_cert_20}, \id{slope_58_13_check},
+  \id{long_walk_charge_bound}: Lemma~\ref{lem:long} for all even $d\ge 12$;
+  \item \id{discharging_bound_29_24}, \id{general_thrackle_29_24},
+  \id{bipartite_thrackle_29_24}, \id{leaf_restoration_29_24},
+  \id{sparse_general_29_24}, \id{sparse_bipartite_29_24}, \id{all_n_29_24}:
+  global discharging yielding $24m+30\chi\le 29n$ from an abstract
+  \id{DischargingRecord29_24};
+  \item \id{theta_hub_parity_law}: Lemma~\ref{lem:hublaw} in its reduced
+  six-sector form for all bipartite $\Th(a,b,c)$ (\code{[propext]});
+  \item \id{rup_refutation_unsat} and \id{orbit_cube_unsat}: abstract RUP
+  soundness (with clause deletions; here \id{isRUP} denotes semantic entailment,
+  whereas the standard implication from a unit-propagation conflict to
+  entailment is not formalized) and exhaustive symmetry-orbit cube soundness
+  (\code{[propext, Quot.sound]} and \code{[]}, respectively);
+  \item \id{barrier_28_23_euler_identity},
+  \id{barrier_28_23_snub_prism_family}, \id{barrier_6_5_euler_identity}:
+  exact Euler-identity arithmetic for Lemma~\ref{lem:blowup} and
+  Theorem~\ref{thm:barrier}.
+\end{itemize}
+
+\subsection{Verification scope}\label{sec:scope}
+
+Because computer-assisted proofs combine formal kernels, standalone verifiers,
+external proof archives, paper proofs, and upstream literature,
+Table~\ref{tab:scope} separates every component of Theorems~\ref{thm:main},
+\ref{thm:barrier}, and~\ref{thm:sat} by its exact verification tier.
+
+\begin{table}[t]
+\centering
+\caption{Exact verification scope and trust boundary across all five layers of this work.}
+\label{tab:scope}
+\footnotesize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}
+  >{\raggedright\arraybackslash}p{0.21\linewidth}
+  >{\raggedright\arraybackslash}p{0.40\linewidth}
+  >{\raggedright\arraybackslash}p{0.34\linewidth}@{}}
+\toprule
+Verification layer & What is machine-checked or proved here & What remains outside this layer \\
+\midrule
+\textbf{1. Pure-\code{Init} Lean~4.34.1 kernel}
+  & $44$ theorems in \id{ConwayThrackle29_24.lean} + \id{AuditAxioms.lean}
+    (\id{discharging_bound_29_24}, \id{theta_hub_parity_law},
+    \id{rup_refutation_unsat}, \id{orbit_cube_unsat}, barrier Euler
+    identities); \id{leanchecker -v --fresh}, $0$ \code{sorry}, $0$
+    \code{native_decide}, standard axioms only.
+  & Construction of \id{DischargingRecord29_24} from a planar drawing;
+    concrete graph-to-DIMACS encoding; unit-propagation checking and execution
+    of concrete RUP proofs. \\[4pt]
+\textbf{2. Exact-\code{Fraction} Python verifiers (float-free)}
+  & \id{verify_tier_a_discharging.py}, \id{verify_c6_orbits.py}, and
+    \id{verify_lean_dp_match.py} (stdlib-only, $0$ \code{ast.Assert},
+    $0$ \code{float} calls, refuse \code{-O}/\code{-OO}): audit all
+    $17$~\cite{Dal2026} deps and $3$ Tier~A manifests, derive
+    $\mathrm{gap}$/$\max_e$, run exact-rational DP checks against recorded
+    tables (and live cross-language comparison against Lean's \id{dpBound} via
+    \id{DpAudit.lean}), verify all $75$ partitions, $58/13\le 50/11$,
+    icosahedron count identities, finite graph checks for $G_2,G_3$, and
+    independent DPLL enumeration of all $16$ spherical $C_6$ maps and all $24$
+    manifest orbit representatives.
+  & Does not replace the general-$k$ or hexagonal-grid proofs of
+    Theorem~\ref{thm:barrier} or replay the $6.07$\,GB RUP archive itself. \\[4pt]
+\textbf{3. Strict C11 RUP verifier \& zero-PySAT replay}
+  & \id{verify_drat_bwd.c} ($12/12$ adversarial tests + bundled live
+    $\DB(6,6,0)$ thrackle smoke replay) + \id{replay_tier_a.py}: replays all
+    $128/128$ cubes ($77{,}841{,}357$ canonical replay steps; $77{,}841{,}377$
+    discovery-order manifest steps, checking exact
+    \id{core_steps == core_replay_steps} on $127$ cubes and the disclosed
+    canonical count $171{,}479$ on \id{Theta_3_3_13_orb1_v1_s10}) across the
+    $384$-file ($6.07$\,GB tarballs / $5.97$\,GB \code{.xz} proofs) companion
+    tarballs (SHA-256 pinned in \id{PROOFS_TARBALLS_SHA256SUMS.txt},
+    \id{EXTERNAL_PROOFS_SHA256SUMS.txt}, and \id{manifest_theta_*.json}).
+  & Full $6.07$\,GB proof archive ($5.97$\,GB \code{.xz} proofs) is packaged
+    in three companion tarballs outside the $<2$\,MB lightweight ZIP (smallest
+    compressed RUP file is $10.50$\,MB); $24$ cubes of $\Th(3,3,13)$ use
+    \id{static_fallback} clause order (identical clause multiset, verified
+    \id{VERIFIED_BWD_RUP_OK} and exact \id{total_steps}; canonical ordering
+    marks $20$ fewer core steps on \id{Theta_3_3_13_orb1_v1_s10}: $171{,}479$
+    vs.\ $171{,}499$). \\[4pt]
+\textbf{4. Paper proofs}
+  & Sector-walk construction and parity-Euler bound (Lemma~\ref{lem:euler}),
+    simple walks and separation (Lemmas~\ref{lem:simple}--\ref{lem:caps}),
+    general-$k$ proof of Theorem~\ref{thm:barrier}, $4$-edge heredity and
+    $\Aut(G)\times\langle R\rangle$ orbit reductions (Section~\ref{sec:cubing}).
+  & Subject to standard human mathematical peer review (not formalized in Lean). \\[4pt]
+\textbf{5. Upstream Dec~2026 dependencies}
+  & Cited with exact commit/SHA-256: Filkovi\'c~\cite[Thm.~1.1]{Fil2026}
+    ($n\le 16\implies m\le n$), $17$ graphs from Daley~\cite{Dal2026}
+    (\code{07fa52c}, $172$ cubes, $51.89\text{M}$ core steps), and Daley's
+    \id{extract_4edge_laws.py} generation of \id{Dal2026_laws_4edge.json}.
+  & Upstream preprints are unrefereed December~2026 results; full unconditional
+    trust depends on independent verification of~\cite{Fil2026} and the $17$
+    graphs of~\cite{Dal2026} (plus \id{Dal2026_laws_4edge.json}). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Reproducibility and AI-assistance disclosure}\label{sec:repro}
+
+\paragraph{Reproducibility and external proof archive retrieval.}
+The lightweight verification archive \id{tao_78a_v1_0_0_verification.zip}
+($<2$\,MB) bundles this manuscript and its complete verification suite:
+\begin{itemize}\raggedright
+  \item \id{lean_bundle/}: standalone pure-\code{Init} Lean~4.34.1 package
+  (\id{ConwayThrackle29_24.lean}, \id{AuditAxioms.lean}, \id{DpAudit.lean},
+  \id{lakefile.toml}, \id{lean-toolchain});
+  \item \id{verify_tier_a_discharging.py}, \id{verify_c6_orbits.py}, and
+  \id{verify_lean_dp_match.py}: float-free, zero-\code{assert}, stdlib-only
+  verifiers for exact-rational discharging/DP checks, $C_6$ orbit enumeration,
+  live Lean/Python DP agreement, icosahedron count identities, and finite
+  $G_2,G_3$ graph checks;
+  \item \id{verify_drat_bwd.c}, \id{test_verifier_soundness.sh},
+  \id{replay_tier_a.py}, \id{Dal2026_thrackle_encoder.py}, and
+  \id{Dal2026_laws_4edge.json}: strict C11 RUP checker and zero-PySAT replayer;
+  \item \id{Dal2026_manifest.json}, \id{manifest_theta_*.json},
+  \id{sample_rup_smoke/DB_6_6_0.*} (live $4$-edge thrackle RUP smoke test),
+  \id{SHA256SUMS.txt}, \id{PROOFS_TARBALLS_SHA256SUMS.txt}, and
+  \id{EXTERNAL_PROOFS_SHA256SUMS.txt} (pinning the $3$ companion tarballs and
+  all $384$ files of the external $6.07$\,GB proof archive).
+\end{itemize}
+The complete $384$-file proof archive ($6.07$\,GB total across three
+store-only companion tarballs; $5.97$\,GB for the compressed \code{.xz} proofs
+alone) is distributed as \id{theta_3_3_13_proofs.tar}
+($583$\,MB), \id{theta_3_5_11_proofs.tar} ($1.20$\,GB), and
+\id{theta_2_8_10_proofs.tar} ($4.28$\,GB) alongside
+\id{tao_78a_v1_0_0_verification.zip} on Zenodo
+(\url{https://doi.org/10.5281/zenodo.25348904}) and GitHub
+(\url{https://github.com/joangorting/ainders-conway-thrackle-78a};
+\id{theta_2_8_10_proofs.tar} split into three $1.5$\,GB parts for GitHub's
+$2$\,GB per-asset limit).
+
+After checking \code{shasum -a 256 -c SHA256SUMS.txt}, a Linux or macOS
+referee can run the fast local checks (requiring Python~3, a C11 compiler,
+and the \code{xz} command-line utility for decompressing \code{.xz} proof
+files; zero external Python packages, zero SAT solver):
+\begin{quote}\footnotesize\raggedright
+\code{python3 -I -S -B verify_tier_a_discharging.py}\\
+\code{python3 -I -S -B verify_c6_orbits.py}\\
+\code{cc -std=c11 -O3 -Wall -Wextra -Werror -Wconversion -Wshadow -DNDEBUG} \texttt{\textbackslash}\\
+\quad\code{verify_drat_bwd.c -o verify_drat_bwd}\\
+\code{./test_verifier_soundness.sh ./verify_drat_bwd}\\
+\code{python3 -I -S -B replay_tier_a.py --graph all --manifests-only} \texttt{\textbackslash}\\
+\quad\code{--smoke --verifier ./verify_drat_bwd}
+\end{quote}
+To independently replay all $128/128$ new refutations from the three companion
+tarballs, verify the tarball checksums, unpack them into \id{<PROOFS_DIR>},
+verify all $384/384$ individual file digests, and run the replayer:
+\begin{quote}\footnotesize\raggedright
+\code{shasum -a 256 -c PROOFS_TARBALLS_SHA256SUMS.txt}\\
+\code{mkdir -p <PROOFS_DIR>}\\
+\code{for t in theta_3_3_13_proofs.tar theta_3_5_11_proofs.tar} \texttt{\textbackslash}\\
+\quad\code{theta_2_8_10_proofs.tar; do tar -xf "$t" -C <PROOFS_DIR>; done}\\
+\code{(cd <PROOFS_DIR> && shasum -a 256 -c} \texttt{\textbackslash}\\
+\quad\code{/path/to/EXTERNAL_PROOFS_SHA256SUMS.txt)}\\
+\code{python3 -I -S -B replay_tier_a.py --graph all} \texttt{\textbackslash}\\
+\quad\code{--proofs-dir <PROOFS_DIR> --verifier ./verify_drat_bwd --workers 8}
+\end{quote}
+In the reference macOS environment the PDF builds reproducibly with Tectonic~0.17.0 (\code{TZ=UTC},
+\code{SOURCE_DATE_EPOCH=1797379200}).
+
+\paragraph{AI-assistance disclosure.}
+Anders Houlberg is the sole human author. He conceived and directed the
+research program, designed the verification and formalization architecture,
+coordinated independent verification passes, and assumes full responsibility
+for the manuscript, its mathematical claims, and its presentation. AI systems
+(including frontier language models used within the Ainders Math Lab workflow)
+were employed as research and engineering tools during literature synthesis,
+discharging LP exploration, barrier graph construction, SAT/CEGAR pipeline
+engineering, Lean~4 proof construction, and LaTeX drafting and copy-editing.
+All Lean~4 theorems listed in Section~\ref{sec:lean} were checked mechanically
+by the Lean~4.34.1 kernel (\code{leanchecker -v --fresh}), all rational
+discharging and barrier checks were verified by standalone standard-library
+Python code, and all $128$ SAT refutations were checked independently by the
+strict C11 verifier \code{verify_drat_bwd.c}. AI assistance does not substitute
+for formal verification or independent human peer review.
+
+\bibliographystyle{plain}
+\bibliography{references}
+\end{document}

@@ -1,0 +1,3403 @@
+{
+  "schema_version": 1,
+  "graph_key": "theta_2_8_10",
+  "completed_jobs": 72,
+  "total_jobs": 72,
+  "laws_sha256": "2ae9ef5721a65ceb31694ea025362db3b5c15094af711a100148a5568d400b17",
+  "verifier_src_sha256": "448ded23e95e22c05056af18ea5bfd5a55a88e70739c62ed383ae8cad34b54ac",
+  "wall_time_s": 9154.164,
+  "sum_cpu_s": 89107.995,
+  "sum_cegar_s": 29666.456,
+  "totals": {
+    "raw_total_steps": 120728639,
+    "raw_core_steps": 55518879,
+    "core_replay_steps": 54121309,
+    "core_drat_bytes": 15321906984
+  },
+  "results": [
+    {
+      "job_id": "Theta_2_8_10_c00_u000_w000_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 0,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68203,
+      "learned_4k2_count": 22830,
+      "total_clauses": 158981,
+      "cegar_iters": 360,
+      "proof_mode": "static",
+      "raw_total_steps": 1336993,
+      "raw_core_steps": 676330,
+      "raw_orig_core": 110768,
+      "core_replay_steps": 661482,
+      "core_replay_orig_core": 114668,
+      "core_drat_bytes": 200044181,
+      "cnf_sha256": "214572405123f35273ad6bd161c7cd5b37d63116cf027a807746213ecb8d9d64",
+      "raw_drat_sha256": "f98f01d130217e076634f3388fad435076d758c9a6c4fb0442be33e73d5879ca",
+      "core_drat_sha256": "99973f593aa28eea399ba057bf20185d4ab54299a11470d1ec5f8599f202e912",
+      "p32_sha256": "e46575540b539fc1d4f3961ab008f43530a0fd4009206944ffec30847aa0845e",
+      "k4_sha256": "3be117ce7daac78d08dde31d5a370794a0b131b119415e80b5f83f235c1825a7",
+      "cegar_s": 277.369,
+      "time_s": 865.262
+    },
+    {
+      "job_id": "Theta_2_8_10_c01_u000_w000_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 1,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 70713,
+      "learned_4k2_count": 23975,
+      "total_clauses": 162636,
+      "cegar_iters": 378,
+      "proof_mode": "static",
+      "raw_total_steps": 1662441,
+      "raw_core_steps": 763064,
+      "raw_orig_core": 115373,
+      "core_replay_steps": 743642,
+      "core_replay_orig_core": 119258,
+      "core_drat_bytes": 209991334,
+      "cnf_sha256": "9e755389b62f53d2d601d430b3945c476c082546a6eed968aa62a0e7368c91ca",
+      "raw_drat_sha256": "ea3cccc355faf945096a655df687779516bf1b494a9944a8b829f6f3dc65cdd9",
+      "core_drat_sha256": "dc7707ff984a84abf93f9da9e60eca9d7bac56482e0f17bf10b0396745a05851",
+      "p32_sha256": "051bdb6392e2a7add444c8b3258195882b386a684c75cc3c5ef8ff7123384394",
+      "k4_sha256": "51c2aa115d505990a444f5dfa98641ce38c9dade6367e90de2d89099a4a333a4",
+      "cegar_s": 297.126,
+      "time_s": 1102.564
+    },
+    {
+      "job_id": "Theta_2_8_10_c02_u000_w001_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 2,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65097,
+      "learned_4k2_count": 20641,
+      "total_clauses": 153686,
+      "cegar_iters": 325,
+      "proof_mode": "static",
+      "raw_total_steps": 1139379,
+      "raw_core_steps": 576074,
+      "raw_orig_core": 106564,
+      "core_replay_steps": 563601,
+      "core_replay_orig_core": 110131,
+      "core_drat_bytes": 163023765,
+      "cnf_sha256": "2b8e4fc6e7bed30f2bcbba027398097f32233790f99cd2f7ab0237ea8e2b3b9c",
+      "raw_drat_sha256": "41411c8da9f8fab23db5119238bd95b8e523892e50d4c7f8bf6f6e3d19954f7b",
+      "core_drat_sha256": "084f3bc058b90d8e83d183cf967847b8f27a7a40b7a107ecda0b8636e966fd19",
+      "p32_sha256": "21a901687144388501b313af2387168afac6c57619f6633d7039e8adcf24e64f",
+      "k4_sha256": "2d9246bdc0a7d2b166017ae6d30e78916c1369dc06aa808ddfe1144c45a74eac",
+      "cegar_s": 229.483,
+      "time_s": 639.193
+    },
+    {
+      "job_id": "Theta_2_8_10_c03_u000_w001_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 3,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66051,
+      "learned_4k2_count": 21479,
+      "total_clauses": 155478,
+      "cegar_iters": 340,
+      "proof_mode": "static",
+      "raw_total_steps": 1382710,
+      "raw_core_steps": 667823,
+      "raw_orig_core": 110055,
+      "core_replay_steps": 653305,
+      "core_replay_orig_core": 113933,
+      "core_drat_bytes": 181569320,
+      "cnf_sha256": "22714210432b332b10b68ff0552d2da5247a16f6a260fba0414cf525502d2b80",
+      "raw_drat_sha256": "a581fec3a79ccd2c347bf5756799b4e8d2ba4a819f9e522f39de9adc5189cf58",
+      "core_drat_sha256": "97594dfa527b5755551338c91a6c7505b7e1b8bd8e33383a80af37948cab3d83",
+      "p32_sha256": "637012fc9da44ca92cf02d3fa6eb71ed3529fef43cfd372f530c7df3761ea2c9",
+      "k4_sha256": "bcc54bb723607e6d557261a596983697dbd1f12e936d2df032d5cc42c14e5652",
+      "cegar_s": 279.997,
+      "time_s": 851.252
+    },
+    {
+      "job_id": "Theta_2_8_10_c04_u000_w010_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 4,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68490,
+      "learned_4k2_count": 22894,
+      "total_clauses": 159332,
+      "cegar_iters": 363,
+      "proof_mode": "static",
+      "raw_total_steps": 1829849,
+      "raw_core_steps": 852684,
+      "raw_orig_core": 115138,
+      "core_replay_steps": 833412,
+      "core_replay_orig_core": 118950,
+      "core_drat_bytes": 242435492,
+      "cnf_sha256": "6b6c06e5f326b61ac59502ce47559dff784f641ac908ebb75f543bdbdb292ca8",
+      "raw_drat_sha256": "1364b03638df602c95e8daade4d1477d71986818b324e3c89e3287d59911124d",
+      "core_drat_sha256": "4755126c2cd47aa19d1af48d40bd91761ce843edfc6f4874dc2f50d47cb4b051",
+      "p32_sha256": "5a0d0f6066efd8066153325720f0e425fa183e9f1e9e9fb993d117b48bf0badf",
+      "k4_sha256": "fafd0609bd17255e3dccfbaea60781231cd07d40f7335b2025f2a9b8376c04e0",
+      "cegar_s": 357.972,
+      "time_s": 1499.545
+    },
+    {
+      "job_id": "Theta_2_8_10_c05_u000_w010_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 5,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72958,
+      "learned_4k2_count": 25144,
+      "total_clauses": 166050,
+      "cegar_iters": 401,
+      "proof_mode": "static",
+      "raw_total_steps": 2265159,
+      "raw_core_steps": 967394,
+      "raw_orig_core": 119863,
+      "core_replay_steps": 946035,
+      "core_replay_orig_core": 124237,
+      "core_drat_bytes": 258672435,
+      "cnf_sha256": "4a96927be5436160e339914b41300916636ac67c7110cd6f78bd1a0450c5bc09",
+      "raw_drat_sha256": "05b3de8037221467d1f2ce1e9c037a9f1e6332c44eefa46dc6ca179d188a76be",
+      "core_drat_sha256": "0f5b7ae514ce1feea78e1fba159db6c16b3976576683a106b78c6668265e874f",
+      "p32_sha256": "c066e95ce2dbc711757a554f7a4f3512f7525e0a98b6b8273b17d1e5f74a09ae",
+      "k4_sha256": "6073c2b2157aebe4ad158772a928759e19e135086db2dafbeccf92af7d53be33",
+      "cegar_s": 401.761,
+      "time_s": 2466.071
+    },
+    {
+      "job_id": "Theta_2_8_10_c06_u000_w011_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 6,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65641,
+      "learned_4k2_count": 21545,
+      "total_clauses": 155134,
+      "cegar_iters": 340,
+      "proof_mode": "static",
+      "raw_total_steps": 1749917,
+      "raw_core_steps": 843776,
+      "raw_orig_core": 111543,
+      "core_replay_steps": 823603,
+      "core_replay_orig_core": 115493,
+      "core_drat_bytes": 230797847,
+      "cnf_sha256": "f190c84ecf5763120ab9f434d7ef2a09bf1278063b6c584f85fd9f27e041053e",
+      "raw_drat_sha256": "cc6633d5bc257f72859e9f1581a6a6faa0f7103eb2d6e127e0ade7552deaea97",
+      "core_drat_sha256": "ae973ac0b88786ae567033cfb60dd77699c4b59138e67cd0fc5a145f9468aa2d",
+      "p32_sha256": "c0703fb358b70023637e91c8d805ca502738187fbfa56accfd72e488f08b0b00",
+      "k4_sha256": "1c09b38aba78b62eac05c3ed8f9a740cde8348f5fbe34d2370b6efe66978eac2",
+      "cegar_s": 303.896,
+      "time_s": 1200.749
+    },
+    {
+      "job_id": "Theta_2_8_10_c07_u000_w011_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 7,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68385,
+      "learned_4k2_count": 23393,
+      "total_clauses": 159726,
+      "cegar_iters": 370,
+      "proof_mode": "static",
+      "raw_total_steps": 1744761,
+      "raw_core_steps": 819791,
+      "raw_orig_core": 114217,
+      "core_replay_steps": 800615,
+      "core_replay_orig_core": 118165,
+      "core_drat_bytes": 219870033,
+      "cnf_sha256": "0e21524d2dab6df81bd24134ca8a31887341149a754b159a2295238ad67576ed",
+      "raw_drat_sha256": "35201a415ff42ca5051dd56ae9c411e19f8febca45b85fd2ce46c6ab909564ad",
+      "core_drat_sha256": "b047e6ee4c3b5c3a0bcc2d77b0d2cf1f673031fba72189db14b7253714f73c15",
+      "p32_sha256": "c21c420adb4936719a20280a7c4e92b234c648fca576d10978e33e866798762f",
+      "k4_sha256": "42d7df1c17a0326474e444516ce50622a1b80452a6c11e9c2eca3c4a83fedbec",
+      "cegar_s": 322.463,
+      "time_s": 1354.675
+    },
+    {
+      "job_id": "Theta_2_8_10_c08_u000_w100_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 8,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 74473,
+      "learned_4k2_count": 26245,
+      "total_clauses": 168666,
+      "cegar_iters": 412,
+      "proof_mode": "static",
+      "raw_total_steps": 2454981,
+      "raw_core_steps": 955335,
+      "raw_orig_core": 123451,
+      "core_replay_steps": 932962,
+      "core_replay_orig_core": 127632,
+      "core_drat_bytes": 274685234,
+      "cnf_sha256": "3a2740882c1bf2828a2ca5ddb05ffa95698d17bef5127b3302fe2355f8b21add",
+      "raw_drat_sha256": "ada8a494111175cb1ca7a924aa61937dc7f605c5fcb5d134fe4c229aec70f9a8",
+      "core_drat_sha256": "ec3595090eecc4c48caae3a2760e5558f114b3a9e9d6baf05931be19c0bcefe3",
+      "p32_sha256": "a45208c8e0815383869e0ca2eada4d75af44f93ec993046bfce2058b095009d4",
+      "k4_sha256": "95b97695d6e20e419cc0dd9006793c5ffe04d0ffaa37d6783882175274e38202",
+      "cegar_s": 429.769,
+      "time_s": 2623.659
+    },
+    {
+      "job_id": "Theta_2_8_10_c09_u000_w100_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 9,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 76057,
+      "learned_4k2_count": 27762,
+      "total_clauses": 171767,
+      "cegar_iters": 442,
+      "proof_mode": "static",
+      "raw_total_steps": 2492748,
+      "raw_core_steps": 1076242,
+      "raw_orig_core": 126798,
+      "core_replay_steps": 1054778,
+      "core_replay_orig_core": 131128,
+      "core_drat_bytes": 305189062,
+      "cnf_sha256": "ce1735806f32c9562e6bd92af09768d8b0a1d2967f2e0b2d074243c63fc936da",
+      "raw_drat_sha256": "ed288ed857c344c887ea4442992c0eadb4c94e5923f1494c8d30c815c4875707",
+      "core_drat_sha256": "3399353e1e78bd84a4e509171ed05824fc9e406afd5597a309ecc2c47b0bee93",
+      "p32_sha256": "fec0481df59647e2dee4189ecd515ec2b3cf01389d412975f1a50576fe5fceba",
+      "k4_sha256": "b707dd296ff7c71282bc55bfbb233a75937b416dfcfdd7cf10b9fea5717469fd",
+      "cegar_s": 472.504,
+      "time_s": 2881.926
+    },
+    {
+      "job_id": "Theta_2_8_10_c10_u000_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 10,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72253,
+      "learned_4k2_count": 24931,
+      "total_clauses": 165132,
+      "cegar_iters": 396,
+      "proof_mode": "static",
+      "raw_total_steps": 1780594,
+      "raw_core_steps": 821189,
+      "raw_orig_core": 119223,
+      "core_replay_steps": 796475,
+      "core_replay_orig_core": 122893,
+      "core_drat_bytes": 232517250,
+      "cnf_sha256": "2e0cbcb462c4072219033882aca4a342fd740bfab840fd1cf3c1d3924c237c8f",
+      "raw_drat_sha256": "ea9385f79e87c1c74bc9ac7063bb42453121a62d30e0d6405537306ca0a23bdb",
+      "core_drat_sha256": "1874981fe238cfafba34ac7bc46d48ec6085651aecbdc9231609f59a993adaf5",
+      "p32_sha256": "8d973b80a9830968aa938b3252a215ed8828733c6ed6ae7f589d3fafa4b3100b",
+      "k4_sha256": "bebe2ae5025b65b7ba15a19d7a1b76f6a26584be348e715a3c20e9cca7761004",
+      "cegar_s": 590.084,
+      "time_s": 2314.403
+    },
+    {
+      "job_id": "Theta_2_8_10_c11_u000_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 11,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 74426,
+      "learned_4k2_count": 26355,
+      "total_clauses": 168729,
+      "cegar_iters": 419,
+      "proof_mode": "static",
+      "raw_total_steps": 2068690,
+      "raw_core_steps": 893284,
+      "raw_orig_core": 122148,
+      "core_replay_steps": 869935,
+      "core_replay_orig_core": 126048,
+      "core_drat_bytes": 237058009,
+      "cnf_sha256": "4392a701080318e563f65aca8176037fe9d71eb7b90536c6666d87e8b2e499ec",
+      "raw_drat_sha256": "2cf49df7b51c0da6cbd8b6b7dad7973fddf799565e7cad662bba61595a96c03e",
+      "core_drat_sha256": "57bbb6f89606fa1e0478687dfcdcdaa37dd2a5f28f7c16fbb9a81fc438a44e49",
+      "p32_sha256": "9a732ed988b85e1084c808f63fa9e15124517136715e09fff461252b2a83efaf",
+      "k4_sha256": "cf206bbf259a4c3fbe21e20a5863ce8b88af2ea51e631e1d46e9f30f0a954046",
+      "cegar_s": 1158.218,
+      "time_s": 2533.356
+    },
+    {
+      "job_id": "Theta_2_8_10_c12_u000_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 12,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72597,
+      "learned_4k2_count": 24691,
+      "total_clauses": 165236,
+      "cegar_iters": 391,
+      "proof_mode": "static",
+      "raw_total_steps": 2494667,
+      "raw_core_steps": 1044745,
+      "raw_orig_core": 122068,
+      "core_replay_steps": 1022285,
+      "core_replay_orig_core": 126358,
+      "core_drat_bytes": 278725344,
+      "cnf_sha256": "d5aaa4c8cb884aa0528b09f7248e832b107e5b54fcc278473431a486cc6ebdcf",
+      "raw_drat_sha256": "6412f46bcbe1fa04d4e2331d3dc59d5573b1be5cf06bfc242a6654e228fe95a5",
+      "core_drat_sha256": "21da8bbb183da2423ef0a168532159a0bc8bf60b5d471b922f1d269b48f9acff",
+      "p32_sha256": "1ce6a0625cc60aeb38a677f05850d0d319508011e3be156d6c2fe223279b95d7",
+      "k4_sha256": "e4865ddaba1350334409bca597bf2d914c4422961ff02ba68ff1aee94dc86804",
+      "cegar_s": 1389.804,
+      "time_s": 2765.07
+    },
+    {
+      "job_id": "Theta_2_8_10_c13_u000_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 13,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 75082,
+      "learned_4k2_count": 26764,
+      "total_clauses": 169794,
+      "cegar_iters": 423,
+      "proof_mode": "static",
+      "raw_total_steps": 2448268,
+      "raw_core_steps": 1107940,
+      "raw_orig_core": 125294,
+      "core_replay_steps": 1084952,
+      "core_replay_orig_core": 129623,
+      "core_drat_bytes": 300678995,
+      "cnf_sha256": "c542b6b83e1fecd33fc6b2f6274bbfabe902fb802626a6a621ba8930b754904d",
+      "raw_drat_sha256": "351d97e67838890c262c9a457f2802a05bb69bd114a8b5ce52bcdebbadeaffb7",
+      "core_drat_sha256": "184e4445140356920c819b1776651c8ce2831c5886171c08ce06829126b75fe0",
+      "p32_sha256": "8f5d3e9cf23b4617fe011f336f213ce7c60b024cfd4e8e941bf55481cbc05e88",
+      "k4_sha256": "779bd0b8a37fdd42fbaad3b97bb7e5d8d7f27dbae56c96dadf13cd61fa65236e",
+      "cegar_s": 1471.199,
+      "time_s": 2740.908
+    },
+    {
+      "job_id": "Theta_2_8_10_c14_u000_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 14,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 71257,
+      "learned_4k2_count": 24833,
+      "total_clauses": 164038,
+      "cegar_iters": 392,
+      "proof_mode": "static",
+      "raw_total_steps": 2424049,
+      "raw_core_steps": 1063610,
+      "raw_orig_core": 122091,
+      "core_replay_steps": 1037782,
+      "core_replay_orig_core": 126181,
+      "core_drat_bytes": 300954188,
+      "cnf_sha256": "2ec4673411b3b4ae28876d5ed8498889cf07e60bb11b26bcf6618f59d269df44",
+      "raw_drat_sha256": "70ba866f882215561a36fc8cf98318f203ea267635c6979306631facd67b245c",
+      "core_drat_sha256": "2bd75d0c6bca2d136955257dd8c60b0040022414229129fcbaa370962c37dad1",
+      "p32_sha256": "55e60cf8a80aa800d35324e0b39176cd511175d5241958af64c70ef2c4744860",
+      "k4_sha256": "0594243541195cd2fa0cc3aecd75a32e6ecf5b8d82ca60fd91ee3eaaf34084eb",
+      "cegar_s": 1314.924,
+      "time_s": 2512.89
+    },
+    {
+      "job_id": "Theta_2_8_10_c15_u000_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 15,
+        "u": [
+          0,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72672,
+      "learned_4k2_count": 24870,
+      "total_clauses": 165490,
+      "cegar_iters": 392,
+      "proof_mode": "static",
+      "raw_total_steps": 2435823,
+      "raw_core_steps": 1037629,
+      "raw_orig_core": 122599,
+      "core_replay_steps": 1017933,
+      "core_replay_orig_core": 126332,
+      "core_drat_bytes": 291718926,
+      "cnf_sha256": "c76b4bdb3dd7e81887c6cacb5b31fca75cd44b1a7371819ea163cf2ff1691b83",
+      "raw_drat_sha256": "e8d032d7f092047e73fd1bb0b7494a4f97aee404589fbffdd1c6bfc7649962a6",
+      "core_drat_sha256": "326bb04c1f09916b4db2e874f885ed9dacb24c3db159352f230c8460580ef43b",
+      "p32_sha256": "f3f0e682d0ad584d185585b96d0bb666005e4f85040e5489ed87475cf8bb8036",
+      "k4_sha256": "9b0afc50c3a789a9dbd1120e7b7ebb10bd76444b69a11e1689e1db7d0e505b6b",
+      "cegar_s": 1342.921,
+      "time_s": 2460.814
+    },
+    {
+      "job_id": "Theta_2_8_10_c16_u001_w001_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 16,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 58390,
+      "learned_4k2_count": 17008,
+      "total_clauses": 143346,
+      "cegar_iters": 268,
+      "proof_mode": "static",
+      "raw_total_steps": 812481,
+      "raw_core_steps": 375990,
+      "raw_orig_core": 94781,
+      "core_replay_steps": 364157,
+      "core_replay_orig_core": 97835,
+      "core_drat_bytes": 91373363,
+      "cnf_sha256": "6d39b4f9a5fde9caa1939811f3e993c1b5114da7e977cdabba148c208ad98a9c",
+      "raw_drat_sha256": "2654c6559a038667baaef855010b4640eb728a6dbd5b51ff252913bf9357ee71",
+      "core_drat_sha256": "193d2a6f51fc6b6fba96bcc536dae3605245d9eea27855cf40a799a09ca3350e",
+      "p32_sha256": "6d94512d2a90b64f2d86752f3b2432af0e1702e69ea36c03104b849d5e58ab6d",
+      "k4_sha256": "68e13ab92a7819a3c34398caf88ec7d3adc55d57cfe6a5bf0d8cde77d5007223",
+      "cegar_s": 408.812,
+      "time_s": 1087.485
+    },
+    {
+      "job_id": "Theta_2_8_10_c17_u001_w001_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 17,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65322,
+      "learned_4k2_count": 20241,
+      "total_clauses": 153511,
+      "cegar_iters": 318,
+      "proof_mode": "static",
+      "raw_total_steps": 1121284,
+      "raw_core_steps": 537299,
+      "raw_orig_core": 106296,
+      "core_replay_steps": 525613,
+      "core_replay_orig_core": 109918,
+      "core_drat_bytes": 145034784,
+      "cnf_sha256": "db7d395f7c86520c8c4a612c9c84a24b1332d91160dbbcfa1f367427bd20a5d8",
+      "raw_drat_sha256": "931d22f524c3067db771e375a4feed165d899d397b5cba5ff8ec07b3fff0d4e1",
+      "core_drat_sha256": "c4f53b2fb6451408af7bc8ff48d0aff3a241af8902454f832fbf95c8133b912b",
+      "p32_sha256": "3d793c22227a37597051d3a66e2629b542595d72d0491cb6325276bc64f23dad",
+      "k4_sha256": "d2838a7ff2d83275556d7b14d077cb05825c0fd1317e1adfb0565491f315da82",
+      "cegar_s": 456.266,
+      "time_s": 883.857
+    },
+    {
+      "job_id": "Theta_2_8_10_c18_u001_w010_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 18,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65137,
+      "learned_4k2_count": 20748,
+      "total_clauses": 153833,
+      "cegar_iters": 327,
+      "proof_mode": "static",
+      "raw_total_steps": 915122,
+      "raw_core_steps": 455616,
+      "raw_orig_core": 100899,
+      "core_replay_steps": 444311,
+      "core_replay_orig_core": 104025,
+      "core_drat_bytes": 113416657,
+      "cnf_sha256": "b0bbe528ddbde94d24a0fccdfbd816c29400dbda19936947dbd8dc044c7a1e40",
+      "raw_drat_sha256": "f722985da9d5c0f439a531c39afebe5dd6a7b411df30ecf7bc209b5ae6714ddb",
+      "core_drat_sha256": "009a62d6ec7c2ae6d84fd271a949be3e0fd083c1d6144b19b83492f2cf68502f",
+      "p32_sha256": "9a15ee80054c8bd793f22e7bd5738009d3378b60cec698ba66ceb21e673f5a9b",
+      "k4_sha256": "d19786f467d3fa4b9c840cc1de8d8e91b2cb1895f46550f1689c10975d539626",
+      "cegar_s": 291.181,
+      "time_s": 614.536
+    },
+    {
+      "job_id": "Theta_2_8_10_c19_u001_w010_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 19,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 70181,
+      "learned_4k2_count": 23457,
+      "total_clauses": 161586,
+      "cegar_iters": 371,
+      "proof_mode": "static",
+      "raw_total_steps": 2194021,
+      "raw_core_steps": 990302,
+      "raw_orig_core": 118675,
+      "core_replay_steps": 963324,
+      "core_replay_orig_core": 122585,
+      "core_drat_bytes": 262921736,
+      "cnf_sha256": "9e220f64413c5b73b5822c914502c553eb1353967a2d885fc792eee1361e1ebe",
+      "raw_drat_sha256": "ff01a006e91a669b166ca4ca2f199dcb2ba360cc508236c9dda28e6939167874",
+      "core_drat_sha256": "9b963bf4e6e9f9f8298b163c06eff16bb83291934b240b090a81df0d7919e470",
+      "p32_sha256": "c996233dfc0925439020cd1c7c1a192fa703b947a3f71907c779dd4f747cd3b1",
+      "k4_sha256": "10f72ec0f67f7fc13ce5dd1c4ea06ef37d2e119530712e9f5d870e5ffa67cf9f",
+      "cegar_s": 502.224,
+      "time_s": 1409.094
+    },
+    {
+      "job_id": "Theta_2_8_10_c20_u001_w011_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 20,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 59952,
+      "learned_4k2_count": 18567,
+      "total_clauses": 146467,
+      "cegar_iters": 292,
+      "proof_mode": "static",
+      "raw_total_steps": 1019170,
+      "raw_core_steps": 481942,
+      "raw_orig_core": 98542,
+      "core_replay_steps": 470045,
+      "core_replay_orig_core": 101997,
+      "core_drat_bytes": 125092913,
+      "cnf_sha256": "68e8e295ed25039d8302cf82c26ca3032e6ee902098abeb6497c6f5a7668457c",
+      "raw_drat_sha256": "dff7d40b6d92055e9a0aa42635f4e2a363999c3cf508354c66d9c49255f76cea",
+      "core_drat_sha256": "f12b09b5149e5d00505176768331a919830cc920ca826508d8e084455add9029",
+      "p32_sha256": "1e30d4e038bea09be631902ec82303db67bd3bb6ddf5157e840d7a1790372452",
+      "k4_sha256": "a1f3d661db86b7195dbaa588c65d09cd35c633771cc685c7223872bb5dc0fb2b",
+      "cegar_s": 204.791,
+      "time_s": 501.23
+    },
+    {
+      "job_id": "Theta_2_8_10_c21_u001_w011_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 21,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66380,
+      "learned_4k2_count": 21888,
+      "total_clauses": 156216,
+      "cegar_iters": 345,
+      "proof_mode": "static",
+      "raw_total_steps": 1835783,
+      "raw_core_steps": 910349,
+      "raw_orig_core": 113615,
+      "core_replay_steps": 891824,
+      "core_replay_orig_core": 117618,
+      "core_drat_bytes": 238045998,
+      "cnf_sha256": "6afc8630d6098796a71fd6846fb991823d505cd712c280e897a9a220b7f8cf62",
+      "raw_drat_sha256": "eb7a2e576a404a6d04ef4c6085ffb408ce3587dc9cf1091d627b0deb14f358d9",
+      "core_drat_sha256": "79b86c916ef0bd82a2dff7ab4bc613d1693740d016343a53c89c5829018bdf6d",
+      "p32_sha256": "ade753ca4cab4382682086419b4299a014713582e52cc63fbcb8874239a78518",
+      "k4_sha256": "2d1ed0559707840c0e7bfc1142b2681f421b4593e99d036f2404232247c4238b",
+      "cegar_s": 334.302,
+      "time_s": 1090.97
+    },
+    {
+      "job_id": "Theta_2_8_10_c22_u001_w100_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 22,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67330,
+      "learned_4k2_count": 21846,
+      "total_clauses": 157124,
+      "cegar_iters": 344,
+      "proof_mode": "static",
+      "raw_total_steps": 1050810,
+      "raw_core_steps": 508393,
+      "raw_orig_core": 107868,
+      "core_replay_steps": 496124,
+      "core_replay_orig_core": 111547,
+      "core_drat_bytes": 146944345,
+      "cnf_sha256": "f5d8ab01f4f6b8e2e312366cf1735ca6362d018e8a1bd78dc71df21dc895854b",
+      "raw_drat_sha256": "9f0bd6db8a586bbb6e40417739e1e23e6c2836048360a6fb8168ab645e062dd8",
+      "core_drat_sha256": "92893ff837bd06c11be1cdd39cc66129266ef3025812489777aeb48b4aadc4d5",
+      "p32_sha256": "5a6a4a69aa329c3faabeb4bcbe9ed507f781386d892cfcd490b3ad0f233ed9ec",
+      "k4_sha256": "270afcf6d791f0e04922042447ba809df1eb437cd4bc758f30d223523c0ab047",
+      "cegar_s": 193.791,
+      "time_s": 528.418
+    },
+    {
+      "job_id": "Theta_2_8_10_c23_u001_w100_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 23,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 74811,
+      "learned_4k2_count": 26267,
+      "total_clauses": 169026,
+      "cegar_iters": 415,
+      "proof_mode": "static",
+      "raw_total_steps": 2492007,
+      "raw_core_steps": 1077561,
+      "raw_orig_core": 126031,
+      "core_replay_steps": 1017539,
+      "core_replay_orig_core": 129507,
+      "core_drat_bytes": 304568082,
+      "cnf_sha256": "196f97e7488a726b603638a60e0faffbb850f7db8ab53610aeca5e71ba3ad9d9",
+      "raw_drat_sha256": "fe1aff44bd5ed227feafbb2732586d88be5d236d51551c264b293e96ed330eb6",
+      "core_drat_sha256": "277018e1615758c015e17562f48cc8ed8eca6008c40191bc9843ec742843b2ec",
+      "p32_sha256": "217e8ec978341286482d08f739ea036650e1bab03a3cf9c1cd7a9be6d7423615",
+      "k4_sha256": "f649c537a787711a8edb74623daa8beb0247c190e8afc58589c59131e179b331",
+      "cegar_s": 422.63,
+      "time_s": 1693.056
+    },
+    {
+      "job_id": "Theta_2_8_10_c24_u001_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 24,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65341,
+      "learned_4k2_count": 21267,
+      "total_clauses": 154556,
+      "cegar_iters": 336,
+      "proof_mode": "static",
+      "raw_total_steps": 945644,
+      "raw_core_steps": 416867,
+      "raw_orig_core": 103033,
+      "core_replay_steps": 405738,
+      "core_replay_orig_core": 106429,
+      "core_drat_bytes": 115901006,
+      "cnf_sha256": "b4d61f01d3cd45da2d1632f9019b6d35d5ad95992c74b451915d35b3d33ce9d6",
+      "raw_drat_sha256": "ac23d752a141e650f4c539ef7916ddac756d07de7fd4378f75a68b7364d9203b",
+      "core_drat_sha256": "c171f0bc988e6a5fcb329d0a76d7c5b9d9727a0def656e31d2ff98869e85b057",
+      "p32_sha256": "1333c81b819ecc4b29d73a69c4262bde6da810616948ff27ca2aa1d17214ded1",
+      "k4_sha256": "5aa811658fe38e10183f0fa359d177839c65d0296176bc16d13ccb7ab4ad1e87",
+      "cegar_s": 162.486,
+      "time_s": 423.887
+    },
+    {
+      "job_id": "Theta_2_8_10_c25_u001_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 25,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72875,
+      "learned_4k2_count": 25546,
+      "total_clauses": 166369,
+      "cegar_iters": 403,
+      "proof_mode": "static",
+      "raw_total_steps": 1776245,
+      "raw_core_steps": 836294,
+      "raw_orig_core": 120674,
+      "core_replay_steps": 817166,
+      "core_replay_orig_core": 124644,
+      "core_drat_bytes": 245794175,
+      "cnf_sha256": "71e49e090550de07efece37209caa249387be22dd379ccaf159e7ad21dee7b2c",
+      "raw_drat_sha256": "4822a67199fd56434c6288d43ad4833f5575c0d83b49b974ce8310c3ee963dfa",
+      "core_drat_sha256": "4f39361fb230034a5135c9142993c5ec8c8d162031015b20304e7e2c34d2b894",
+      "p32_sha256": "22ffa0df74f35ca12d0c46cab3173d081c6bee54405cdeee25f51adb003c0d1f",
+      "k4_sha256": "129687c8832cc789a316af6dab275cf34264195759a0a42516bf0bbc61f34e91",
+      "cegar_s": 350.936,
+      "time_s": 1155.642
+    },
+    {
+      "job_id": "Theta_2_8_10_c26_u001_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 26,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66916,
+      "learned_4k2_count": 21649,
+      "total_clauses": 156513,
+      "cegar_iters": 343,
+      "proof_mode": "static",
+      "raw_total_steps": 1336433,
+      "raw_core_steps": 678978,
+      "raw_orig_core": 110328,
+      "core_replay_steps": 664798,
+      "core_replay_orig_core": 113644,
+      "core_drat_bytes": 176690558,
+      "cnf_sha256": "9eac33ea29eeac94de6a263d6d99749dc3d81ac3d41dc64df50dcd45310d7295",
+      "raw_drat_sha256": "805d41a47fb22b932740a7601599e3743a891e1d192b4ae812d8f49fefea3c85",
+      "core_drat_sha256": "169c8529b660e6257b3dc8f9b988efbbad4df4e7ff4945421cd9aaf646ae0857",
+      "p32_sha256": "5d7edea73e85f369c8490940d34116572149ce5deb191a1a2984c75022f89118",
+      "k4_sha256": "45e36ccffc3240b524516c1576fbf7290dcab9eb0202b737ecc20a08000b8d57",
+      "cegar_s": 235.019,
+      "time_s": 757.55
+    },
+    {
+      "job_id": "Theta_2_8_10_c27_u001_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 27,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 75708,
+      "learned_4k2_count": 26366,
+      "total_clauses": 170022,
+      "cegar_iters": 416,
+      "proof_mode": "static",
+      "raw_total_steps": 2564078,
+      "raw_core_steps": 1115104,
+      "raw_orig_core": 126136,
+      "core_replay_steps": 1092207,
+      "core_replay_orig_core": 130135,
+      "core_drat_bytes": 312812869,
+      "cnf_sha256": "686ba0b0390a010b8939eeafa7ecf3ad8fbd18c1bb3bdc6becc4cd46203f4e84",
+      "raw_drat_sha256": "48883b7555af851d4621fda982123ee301160f26a576695fb5d607fc96e0bb38",
+      "core_drat_sha256": "4be67f1d231113da71c4521ba02173b6628d1bff191d4492d55694667c0007eb",
+      "p32_sha256": "0fa846e50d4cac3c95bc4082dffc57c364de54331e8337002284b417f166c0ae",
+      "k4_sha256": "0711ffd6c234e7d81c6fbcc579026d201bebf7ae7ccf6f172d5f9a2fcb95a62e",
+      "cegar_s": 546.744,
+      "time_s": 1869.815
+    },
+    {
+      "job_id": "Theta_2_8_10_c28_u001_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 28,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65811,
+      "learned_4k2_count": 21562,
+      "total_clauses": 155321,
+      "cegar_iters": 341,
+      "proof_mode": "static",
+      "raw_total_steps": 1246474,
+      "raw_core_steps": 630603,
+      "raw_orig_core": 108876,
+      "core_replay_steps": 616891,
+      "core_replay_orig_core": 112489,
+      "core_drat_bytes": 175338397,
+      "cnf_sha256": "6881ec3a5d849bed932a2e636a9f3613f6a30fb541c50551d5e6daf7fc514535",
+      "raw_drat_sha256": "49087af665c0614f298cccdb23b21026f24609eeb33393a67ee217d8ab10c5d4",
+      "core_drat_sha256": "51564470d6a40e14d0895035ace47e003f41d8ac0139723b3950e3c7c7ad8ca2",
+      "p32_sha256": "d8e68f739bf96e0a1517d75322b63ec2992b1d1f220111065fd94ba68739af86",
+      "k4_sha256": "0fa85f0d9dede659a10fb153da572929c667be60b387bcdf24083b9ce6a25e64",
+      "cegar_s": 240.169,
+      "time_s": 714.091
+    },
+    {
+      "job_id": "Theta_2_8_10_c29_u001_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 29,
+        "u": [
+          0,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72157,
+      "learned_4k2_count": 25301,
+      "total_clauses": 165406,
+      "cegar_iters": 398,
+      "proof_mode": "static",
+      "raw_total_steps": 2340877,
+      "raw_core_steps": 1038290,
+      "raw_orig_core": 122510,
+      "core_replay_steps": 1013433,
+      "core_replay_orig_core": 126455,
+      "core_drat_bytes": 287271036,
+      "cnf_sha256": "0f929b696223f09fc5634daf14a6098d2b9d91b0a28d83ef509778cc2fe7aa61",
+      "raw_drat_sha256": "0c84f5d5cb1f740853a46066177eeb4cf66c63f19d0699b5e77e6082a29e0480",
+      "core_drat_sha256": "81c1970b57dd2c0e42481e71bff2294ea08aa4ac0e48ee65866051fed3b79218",
+      "p32_sha256": "4e294dbb3ae66758e9576998f98820254c42635f316563e3e970429d663ff920",
+      "k4_sha256": "a6793da7062110ed32077b6d34659ced775f625d02f6a84b5007033342e3bcef",
+      "cegar_s": 455.781,
+      "time_s": 1635.195
+    },
+    {
+      "job_id": "Theta_2_8_10_c30_u010_w010_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 30,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 63459,
+      "learned_4k2_count": 19792,
+      "total_clauses": 151199,
+      "cegar_iters": 312,
+      "proof_mode": "static",
+      "raw_total_steps": 1134002,
+      "raw_core_steps": 582074,
+      "raw_orig_core": 104118,
+      "core_replay_steps": 570165,
+      "core_replay_orig_core": 107799,
+      "core_drat_bytes": 159493271,
+      "cnf_sha256": "2a5a448a1211d647ce581d46029c37ea9df6b625aef61f36d33c8d1e9a4549ee",
+      "raw_drat_sha256": "3ce39686e3bb5541b8c70d7ab0d70fc6bc4a9a540ca7a06a78ad5fe36d52df92",
+      "core_drat_sha256": "61e96e9f06e098d9ab8c44cb7854e1a53ef8a69dcc861a07479769e2a7baee2e",
+      "p32_sha256": "3977acbf6f2d5dfbe1cce7e33f11b501a49fed4939e1a284d2db22624c480049",
+      "k4_sha256": "dc88dc5a02f0ab433d23619a98b767b273f917c74a82a1ffaf25f3a4293ddc43",
+      "cegar_s": 238.766,
+      "time_s": 695.148
+    },
+    {
+      "job_id": "Theta_2_8_10_c31_u010_w010_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 31,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 64543,
+      "learned_4k2_count": 20044,
+      "total_clauses": 152535,
+      "cegar_iters": 317,
+      "proof_mode": "static",
+      "raw_total_steps": 1758030,
+      "raw_core_steps": 862051,
+      "raw_orig_core": 110713,
+      "core_replay_steps": 842288,
+      "core_replay_orig_core": 114879,
+      "core_drat_bytes": 239267515,
+      "cnf_sha256": "760ccf61d1521a0c9f0f658316644248047c7e659312dc4d75c866951fd0ce28",
+      "raw_drat_sha256": "8f5aba772554e0fa5b57618882df52eb27676be84e4e0036e44cd0d208b77366",
+      "core_drat_sha256": "4c691c816a76774227a0fe6d38151709ca3a39ddf70065d7c4bc6d07f40f69a1",
+      "p32_sha256": "65aaa8819782514fe8cf174e126df4905645035496a60446bdd2ab4572f21236",
+      "k4_sha256": "2ff2a0b4fdb44374f7e6376f1d6bf11c17dbdedaf8ad3c2e6c65468edb5e719e",
+      "cegar_s": 342.421,
+      "time_s": 1206.573
+    },
+    {
+      "job_id": "Theta_2_8_10_c32_u010_w011_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 32,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 60826,
+      "learned_4k2_count": 18744,
+      "total_clauses": 147518,
+      "cegar_iters": 295,
+      "proof_mode": "static",
+      "raw_total_steps": 1052178,
+      "raw_core_steps": 563771,
+      "raw_orig_core": 101381,
+      "core_replay_steps": 551486,
+      "core_replay_orig_core": 104921,
+      "core_drat_bytes": 157814771,
+      "cnf_sha256": "364311364b1fcb19deccb38b6f80e6b71d3e429c4195538898c64a5c16477bd6",
+      "raw_drat_sha256": "f028a625f980af3574444d69bacce8c95d79956574dcdbe7cbb73e9bb449a6e8",
+      "core_drat_sha256": "69e7ec9106871b4b6c52bc088e67e72971172a3701f1e69844d0f83ffc563c96",
+      "p32_sha256": "42bf947fb1a045c300bb226a859209087d85f2b241b9c4fb94a62aea5de55c1f",
+      "k4_sha256": "7f05c44be653f113143ec46b0c50cceee531302b209e213bfb317a7b9439febb",
+      "cegar_s": 227.077,
+      "time_s": 675.322
+    },
+    {
+      "job_id": "Theta_2_8_10_c33_u010_w011_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 33,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 60878,
+      "learned_4k2_count": 18356,
+      "total_clauses": 147182,
+      "cegar_iters": 289,
+      "proof_mode": "static",
+      "raw_total_steps": 1361900,
+      "raw_core_steps": 673840,
+      "raw_orig_core": 104806,
+      "core_replay_steps": 659180,
+      "core_replay_orig_core": 108645,
+      "core_drat_bytes": 191722629,
+      "cnf_sha256": "f6355b98ee2a23b102452951cc5594c77c29f723dadbb3eff8b25d045b7254e8",
+      "raw_drat_sha256": "cac3da617f156a82ddf933ab73efe9b008a2a1e02f2fb9297d5caa96fe5ab31e",
+      "core_drat_sha256": "eb01e0774532538878f54a245ea5b011651bb00088e63692424881fbf4d3f4e5",
+      "p32_sha256": "4deebfd9008cf880244df92247d68944fa11e5d93bd40856fc1f0b1829101413",
+      "k4_sha256": "940bfa5f6d2909c16bda34c2a92d076370ade8a61bc9fe435f6db3c5905503f1",
+      "cegar_s": 283.847,
+      "time_s": 902.772
+    },
+    {
+      "job_id": "Theta_2_8_10_c34_u010_w100_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 34,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 73392,
+      "learned_4k2_count": 24754,
+      "total_clauses": 166094,
+      "cegar_iters": 392,
+      "proof_mode": "static",
+      "raw_total_steps": 2501218,
+      "raw_core_steps": 1037999,
+      "raw_orig_core": 122666,
+      "core_replay_steps": 1015472,
+      "core_replay_orig_core": 126621,
+      "core_drat_bytes": 284560087,
+      "cnf_sha256": "4acb8f7abcf6fcd06900392e8db343fdfdad72798f318a2aaae48825886ef0d3",
+      "raw_drat_sha256": "150f5f5c60b63d1592ae80b2c71407347e8f9b39939f5569dc1108d86989d4c2",
+      "core_drat_sha256": "4ced905e7b100f45fbe78537d4c7835425760323cca16ec215c967d4581a9c07",
+      "p32_sha256": "5d631275df94d6a3b110bfaf7353a781a1f34a31edba3b4816fb8a00e46d3d75",
+      "k4_sha256": "03021f849477511c0a528b2aef84de2e5427193dd6818594c2098bf8b2528fcf",
+      "cegar_s": 597.278,
+      "time_s": 1770.768
+    },
+    {
+      "job_id": "Theta_2_8_10_c35_u010_w100_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 35,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 75989,
+      "learned_4k2_count": 27112,
+      "total_clauses": 171049,
+      "cegar_iters": 428,
+      "proof_mode": "static",
+      "raw_total_steps": 2687830,
+      "raw_core_steps": 1189093,
+      "raw_orig_core": 126884,
+      "core_replay_steps": 1166262,
+      "core_replay_orig_core": 131034,
+      "core_drat_bytes": 360300145,
+      "cnf_sha256": "6a0b5c0a4d81bd7647be889984010bdc2af72eaf65ca89e9470ad040122a93b8",
+      "raw_drat_sha256": "7225e96a83c5da408cfbbe455f2ced3d3a29af0e00860a02e1e8ae552da26960",
+      "core_drat_sha256": "d383be82880051ba185ff7e165d4de1c087567c5f8cdb45c8eb09fd72ae72cad",
+      "p32_sha256": "434bf019a149c842a4b76fd2db64002fc136920d16303a2c3ed8d1373640a50d",
+      "k4_sha256": "9e26472aef3efb0932d6cdd7bf40e02eaedc4d5c669bb359f63cd43be8960947",
+      "cegar_s": 699.826,
+      "time_s": 2085.562
+    },
+    {
+      "job_id": "Theta_2_8_10_c36_u010_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 36,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 72009,
+      "learned_4k2_count": 24587,
+      "total_clauses": 164544,
+      "cegar_iters": 389,
+      "proof_mode": "static",
+      "raw_total_steps": 2222210,
+      "raw_core_steps": 1012272,
+      "raw_orig_core": 120967,
+      "core_replay_steps": 988613,
+      "core_replay_orig_core": 124924,
+      "core_drat_bytes": 286754666,
+      "cnf_sha256": "a6d55d8e4e6470d684c0b562404615df804546d3e20b83177b6dfea8bce0d590",
+      "raw_drat_sha256": "9270aec6897e13d51ad798b87a560c13c01266c644824810ad1eb5267d8305b5",
+      "core_drat_sha256": "73cca956145558fcdff683612797e427f8839bb6f58760a60091d5fc23f3865b",
+      "p32_sha256": "225f6fd44d8e92eb7fa644539d2aa0ee9581db01bc516c9aafd9ee19dd88bf34",
+      "k4_sha256": "af221710aa749a46d67b6b17e43af7bcd82bde58411764a2da252fc60c02b9b4",
+      "cegar_s": 430.502,
+      "time_s": 1476.597
+    },
+    {
+      "job_id": "Theta_2_8_10_c37_u010_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 37,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 73804,
+      "learned_4k2_count": 25704,
+      "total_clauses": 167456,
+      "cegar_iters": 407,
+      "proof_mode": "static",
+      "raw_total_steps": 2680548,
+      "raw_core_steps": 1136360,
+      "raw_orig_core": 125160,
+      "core_replay_steps": 1112231,
+      "core_replay_orig_core": 129545,
+      "core_drat_bytes": 330058864,
+      "cnf_sha256": "21ac74df90fe34e14b09c657f088a0ff26deafbd6910520717301ffd71fdda61",
+      "raw_drat_sha256": "96fd1de7b175498386fb0a072948cbba9f78744b7fd393faac67ce80deb6b9b8",
+      "core_drat_sha256": "239061605bd9bc2c5338337d96dbd16f07f22422c6537562766e742e412e61bb",
+      "p32_sha256": "310cee39c48be7e1ac6411dad52e66005346f93a918e4e61ad09f94b266fa997",
+      "k4_sha256": "9569293411935db36032232e21d53c8f55b001a2d2c4cfbba97050dd3679f22f",
+      "cegar_s": 645.43,
+      "time_s": 1951.659
+    },
+    {
+      "job_id": "Theta_2_8_10_c38_u010_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 38,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66786,
+      "learned_4k2_count": 20689,
+      "total_clauses": 155423,
+      "cegar_iters": 325,
+      "proof_mode": "static",
+      "raw_total_steps": 2277830,
+      "raw_core_steps": 916342,
+      "raw_orig_core": 113445,
+      "core_replay_steps": 893970,
+      "core_replay_orig_core": 117478,
+      "core_drat_bytes": 247672740,
+      "cnf_sha256": "979250d1f1d3b3aff92e51d83d7dccf44ce6c3c6d6a1018d7a3c13f909e5dcbe",
+      "raw_drat_sha256": "a547a3acb6e20b25a66d3a8441764e2ebe86b55afebd8578d33428ec11b2fc08",
+      "core_drat_sha256": "ae844e865085f527226d5bae09dea505f599490902df03fc921ca1ae77f536b2",
+      "p32_sha256": "38f72022308cf1998d9793bf11c31548e11ade29b96e74633125b185d9688d14",
+      "k4_sha256": "feff48979dc7b6bbef05378748044ffd0196657d214f2018f1ecbcfc36396aac",
+      "cegar_s": 458.581,
+      "time_s": 1443.206
+    },
+    {
+      "job_id": "Theta_2_8_10_c39_u010_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 39,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68760,
+      "learned_4k2_count": 21766,
+      "total_clauses": 158474,
+      "cegar_iters": 343,
+      "proof_mode": "static",
+      "raw_total_steps": 2421083,
+      "raw_core_steps": 1038952,
+      "raw_orig_core": 117981,
+      "core_replay_steps": 1017055,
+      "core_replay_orig_core": 122214,
+      "core_drat_bytes": 279122117,
+      "cnf_sha256": "09bfef282c127da54423afab8a23438e70677b7c4c922fa31792362902915354",
+      "raw_drat_sha256": "b3bfb162ad34b5d3062c34446fa39bacc34c31449745391310771659385c79b8",
+      "core_drat_sha256": "bf804fb9eb1dbc66cb4121915adb880a581231272c5cbc1aeb69018baa4c198d",
+      "p32_sha256": "5b22a34e2a85b7abadd528af89ede41fbe7ebb7131e7c5ed932b3172e4e95554",
+      "k4_sha256": "9e5b57fae676777165583f2245be047fd88b58751fae8834ef58e27824122c88",
+      "cegar_s": 514.598,
+      "time_s": 1670.112
+    },
+    {
+      "job_id": "Theta_2_8_10_c40_u010_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 40,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65805,
+      "learned_4k2_count": 20749,
+      "total_clauses": 154502,
+      "cegar_iters": 328,
+      "proof_mode": "static",
+      "raw_total_steps": 1604643,
+      "raw_core_steps": 777416,
+      "raw_orig_core": 111108,
+      "core_replay_steps": 760220,
+      "core_replay_orig_core": 115104,
+      "core_drat_bytes": 210503682,
+      "cnf_sha256": "1db18c2f346b2bdeb2294328fffe66322a723cc439bf5ee3434850cd0bc4442b",
+      "raw_drat_sha256": "fae992146214ae6aea7918b13f5d3ef83fd6a0afd793f428ab3ec2939d3fcbe2",
+      "core_drat_sha256": "21a04a95d7db6ad5ee5c242aef4cc1976b0f9de2dac8cd244c40013c32fdb386",
+      "p32_sha256": "51206a7babc762e02b331f3ebf26194cc9fb807e8d80289d9a1b7f78dd30dd8c",
+      "k4_sha256": "18f9f1886cde3063e38cac655c8b6bf314b369b0fe0a06178ab84d5bf62e834c",
+      "cegar_s": 355.228,
+      "time_s": 1025.411
+    },
+    {
+      "job_id": "Theta_2_8_10_c41_u010_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 41,
+        "u": [
+          0,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67339,
+      "learned_4k2_count": 21250,
+      "total_clauses": 156537,
+      "cegar_iters": 335,
+      "proof_mode": "static",
+      "raw_total_steps": 2184037,
+      "raw_core_steps": 1003228,
+      "raw_orig_core": 117540,
+      "core_replay_steps": 983255,
+      "core_replay_orig_core": 121025,
+      "core_drat_bytes": 278615827,
+      "cnf_sha256": "7eabd2ae6a3d5f1d29a01cd80f146cd568ca1a4a4ac366338e062a2a65031efb",
+      "raw_drat_sha256": "3ca14cb5c698e495ca98aabd213996f0b53b0d923542baa22f9d86d58ae0240c",
+      "core_drat_sha256": "f4922455c6d786d07ca216a501aa765b9099e4b1156977e0467216953979f262",
+      "p32_sha256": "4c88f167969d70e3bacb634853cb012c3cb005925718d29fc4b8d9d5a93f5976",
+      "k4_sha256": "dda4244c336289cb8d6c3a6dc3855fa0aad76dbe5caeb51ffa13743feb59190e",
+      "cegar_s": 433.537,
+      "time_s": 1452.826
+    },
+    {
+      "job_id": "Theta_2_8_10_c42_u011_w011_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 42,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 53339,
+      "learned_4k2_count": 15609,
+      "total_clauses": 136896,
+      "cegar_iters": 245,
+      "proof_mode": "static",
+      "raw_total_steps": 900061,
+      "raw_core_steps": 422136,
+      "raw_orig_core": 92506,
+      "core_replay_steps": 411509,
+      "core_replay_orig_core": 95744,
+      "core_drat_bytes": 109055838,
+      "cnf_sha256": "dbb683c87ac55d2593950f3bb102f6ef8ee232c6194daadba2e80b33dfb246d9",
+      "raw_drat_sha256": "67f491af13596af6a605b7a6a6dc0665da4f22c247c48b3391f4ee2c6bd09d8d",
+      "core_drat_sha256": "c6f1403f60456b651e0d1996f970286c03317038c740aafa167e32ffe3d55811",
+      "p32_sha256": "36827cf73f6103807185e5d74cc8bf5da46cfee27e0f9d53d69b3d9a9f967f42",
+      "k4_sha256": "67d88a2304e1ce625ee5f642e21a2c36df429b1ee9693fbd9ac5cc70b47b8e59",
+      "cegar_s": 147.642,
+      "time_s": 434.072
+    },
+    {
+      "job_id": "Theta_2_8_10_c43_u011_w011_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 43,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          0,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 62967,
+      "learned_4k2_count": 19671,
+      "total_clauses": 150586,
+      "cegar_iters": 308,
+      "proof_mode": "static",
+      "raw_total_steps": 1172561,
+      "raw_core_steps": 566099,
+      "raw_orig_core": 104876,
+      "core_replay_steps": 553405,
+      "core_replay_orig_core": 108643,
+      "core_drat_bytes": 161194026,
+      "cnf_sha256": "48d14215f1b8555f5ec816497f6bda33c107cc15e2192beb1f6b8dd93beac40a",
+      "raw_drat_sha256": "0e6ea92b597a804f86c61f909aa5a81b0f5417302f0b3e4af8b1026d50f27026",
+      "core_drat_sha256": "bc8a17f5ad34653261ac32ca3e0da6f554fff24d8d1f9e2d859c9a856d09c85d",
+      "p32_sha256": "b5d107eee0f57507631fa00d7132d55c95b52ed76b6fd5aa7379d85b5847234a",
+      "k4_sha256": "481ee0b54833e836a83ebea63f71612ca4c75f909fb78c0e907857d6128d8dd4",
+      "cegar_s": 258.498,
+      "time_s": 688.259
+    },
+    {
+      "job_id": "Theta_2_8_10_c44_u011_w100_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 44,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67068,
+      "learned_4k2_count": 22249,
+      "total_clauses": 157265,
+      "cegar_iters": 351,
+      "proof_mode": "static",
+      "raw_total_steps": 2135253,
+      "raw_core_steps": 987835,
+      "raw_orig_core": 115513,
+      "core_replay_steps": 966314,
+      "core_replay_orig_core": 119405,
+      "core_drat_bytes": 268036044,
+      "cnf_sha256": "112cbd7062f238e85d3972d7ce301f27d498c5edd2f50258d0b7d307180fca8d",
+      "raw_drat_sha256": "ac49628ce4b789d1a8642604b0528d97138386283a4cac07b368bff9e3c480e6",
+      "core_drat_sha256": "5e71bb68aa0c4e4ffd35cbfb8cf91a7d1b00299e4663cf72ce6a31eb89b8ea8c",
+      "p32_sha256": "3920277045fad5a39e9dbe0c8e0d5070dccdce5a1cf6e02846eec4dc62a3ba7b",
+      "k4_sha256": "f815bf612813c8c5ee88ccb6b0602bdf02bc75b9a396f2be91a60211d729935f",
+      "cegar_s": 332.903,
+      "time_s": 1417.244
+    },
+    {
+      "job_id": "Theta_2_8_10_c45_u011_w100_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 45,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 75337,
+      "learned_4k2_count": 26150,
+      "total_clauses": 169435,
+      "cegar_iters": 411,
+      "proof_mode": "static",
+      "raw_total_steps": 2649663,
+      "raw_core_steps": 1087312,
+      "raw_orig_core": 124936,
+      "core_replay_steps": 1002298,
+      "core_replay_orig_core": 128272,
+      "core_drat_bytes": 310529849,
+      "cnf_sha256": "78ddb430c4e5a5c4a328bb01e06869348cd93764161b6bfaf5e0605dbaa36ed0",
+      "raw_drat_sha256": "2caaa6f7ccafff56ba291bb6adafa740bb9f74e4455f993c55e301cc699587a6",
+      "core_drat_sha256": "05a4ca25c3113908bef3dfabff29efcee1fb008abed9d4ce6209598124318443",
+      "p32_sha256": "9d09f509c2cceeeafa59aaa9eae5d1f6ed2d282208ba3dcf1522a6dcae8493bd",
+      "k4_sha256": "2fa02cc6e6afb9147a04538701d5664eac743dc531c58bb18df901788e8de5f5",
+      "cegar_s": 607.059,
+      "time_s": 1963.072
+    },
+    {
+      "job_id": "Theta_2_8_10_c46_u011_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 46,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66614,
+      "learned_4k2_count": 21312,
+      "total_clauses": 155874,
+      "cegar_iters": 336,
+      "proof_mode": "static",
+      "raw_total_steps": 1692110,
+      "raw_core_steps": 845730,
+      "raw_orig_core": 113875,
+      "core_replay_steps": 827351,
+      "core_replay_orig_core": 117691,
+      "core_drat_bytes": 244411743,
+      "cnf_sha256": "5a6e23e06b1fb9e858a316c40c6fb6f184fdec7ea378d55a986439e944e0518e",
+      "raw_drat_sha256": "84712317856fbeb4230dbf60d40af76b93076f6e56b728b3d256467b12b6a94d",
+      "core_drat_sha256": "7370d248a38d45ddcb2f6de33a553bf78da479ece4015241119fac2ae9287ef2",
+      "p32_sha256": "f96838d1904392257978a02889898fff9aa66d5cbac3eb940dd07ff5c77b23d1",
+      "k4_sha256": "2cfc9875d985370bc029dde8f6eed092fe59c3ea345dcf33932f824089364f67",
+      "cegar_s": 327.809,
+      "time_s": 1167.517
+    },
+    {
+      "job_id": "Theta_2_8_10_c47_u011_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 47,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 74014,
+      "learned_4k2_count": 25944,
+      "total_clauses": 167906,
+      "cegar_iters": 411,
+      "proof_mode": "static",
+      "raw_total_steps": 2409090,
+      "raw_core_steps": 1069255,
+      "raw_orig_core": 124166,
+      "core_replay_steps": 1047238,
+      "core_replay_orig_core": 128078,
+      "core_drat_bytes": 297375162,
+      "cnf_sha256": "14c1daecf29bd5a4f46ddf228d04f4e95a2d9a6a6ec8aa2ffa197996245d4db2",
+      "raw_drat_sha256": "6ffeb6bee1d5776c9122b27a184073dfbc62c9ac0769e6fd9f5123e96c4473c3",
+      "core_drat_sha256": "7a24b2c7f80a3c879b8cc00990e651154060033efbc1c1a193d14133f94033e4",
+      "p32_sha256": "c270cbbdcd848ad2a9a2f486ed50049878388eaa614e44c6b81a6db3f7954fd2",
+      "k4_sha256": "703de0efdf00793c35e6f1adedf271b69555d6606b30a8f3fef272aa2df91401",
+      "cegar_s": 563.085,
+      "time_s": 1837.192
+    },
+    {
+      "job_id": "Theta_2_8_10_c48_u011_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 48,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 61350,
+      "learned_4k2_count": 18180,
+      "total_clauses": 147478,
+      "cegar_iters": 285,
+      "proof_mode": "static",
+      "raw_total_steps": 1147120,
+      "raw_core_steps": 558997,
+      "raw_orig_core": 101568,
+      "core_replay_steps": 545602,
+      "core_replay_orig_core": 105217,
+      "core_drat_bytes": 156960519,
+      "cnf_sha256": "801e97298d0bbab0b97019d3e3c057bf8e5108edee333e1610a85fdf4dd00128",
+      "raw_drat_sha256": "ab934aab932e9e824dbc20b401d977fbc85bef2c5157dd25032009c3f170c3b3",
+      "core_drat_sha256": "2e0c166f3d83b45ab8882c531369b06d77f315871d443bb2488515de64a1a1b5",
+      "p32_sha256": "ebec34545216e38cc4081fe181e8b5c921c4f733967d9e45ee7ca9fb7faaaa52",
+      "k4_sha256": "488ab6391e93cd82e16a9c5f2ff9562e72e9d464e7bfd73553a7e1a2575cfab1",
+      "cegar_s": 244.358,
+      "time_s": 726.164
+    },
+    {
+      "job_id": "Theta_2_8_10_c49_u011_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 49,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67933,
+      "learned_4k2_count": 21842,
+      "total_clauses": 157723,
+      "cegar_iters": 343,
+      "proof_mode": "static",
+      "raw_total_steps": 2273314,
+      "raw_core_steps": 1041022,
+      "raw_orig_core": 117769,
+      "core_replay_steps": 1017231,
+      "core_replay_orig_core": 121911,
+      "core_drat_bytes": 282123089,
+      "cnf_sha256": "fdecc60a2fb6e434599e52849959867c9430a33eaa91b0ed669dacb66abffa09",
+      "raw_drat_sha256": "6617c6b03d079f09cd7528d706a1d00ce7f44475479b505eed34cea56dff2bb0",
+      "core_drat_sha256": "e468c87c2c0176012d72ea5f1b49cb03cbb9079c97726b93beac258c0ce26b5c",
+      "p32_sha256": "7ccb80cbe3488b8b0e37b48bfa15c9b516ee0834b2a16080bdaaabe16fb14c09",
+      "k4_sha256": "c99b34548c0542a78f7f4228eaaf93866ed388680435e63ab2943c40594167f6",
+      "cegar_s": 491.988,
+      "time_s": 1685.942
+    },
+    {
+      "job_id": "Theta_2_8_10_c50_u011_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 50,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 58149,
+      "learned_4k2_count": 17361,
+      "total_clauses": 143458,
+      "cegar_iters": 274,
+      "proof_mode": "static",
+      "raw_total_steps": 1278881,
+      "raw_core_steps": 623016,
+      "raw_orig_core": 101869,
+      "core_replay_steps": 608834,
+      "core_replay_orig_core": 105264,
+      "core_drat_bytes": 175068565,
+      "cnf_sha256": "f1badb9bc23263e7238c4ecb63d626010a40cf8425e8f6a17cae0b2da553e09a",
+      "raw_drat_sha256": "85e7c1239aea1b72331e062ff87f86d4786a30289c0df6522b36913c538ccd41",
+      "core_drat_sha256": "d082b2cf44c1ed3fc415b647482d572212fd00b3f99691f07e7dfe92e53f0a2e",
+      "p32_sha256": "85686931d0320528a5a657960265be5aa1231685e4b6f41316078215ee2310a9",
+      "k4_sha256": "9fe2514acb43ad59dc5233e924c1afc93e84e2518f26e2b667f2cda54b708412",
+      "cegar_s": 292.218,
+      "time_s": 827.083
+    },
+    {
+      "job_id": "Theta_2_8_10_c51_u011_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 51,
+        "u": [
+          0,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65978,
+      "learned_4k2_count": 21362,
+      "total_clauses": 155288,
+      "cegar_iters": 338,
+      "proof_mode": "static",
+      "raw_total_steps": 2339653,
+      "raw_core_steps": 1025170,
+      "raw_orig_core": 116328,
+      "core_replay_steps": 987991,
+      "core_replay_orig_core": 120235,
+      "core_drat_bytes": 285307913,
+      "cnf_sha256": "311ed36b1f4d7fde9d4bf63f7ace404adb841a614843210c48e032ac19292d17",
+      "raw_drat_sha256": "e520ae561c331c321dac7af0024e66a23423de9a7e14342a9699d18b33854dbe",
+      "core_drat_sha256": "5793cc3b82b335b661d7285c6293b6f112675ccf69d2896a2ab213d807aa9dfa",
+      "p32_sha256": "3e1e69793b96116abdd5cfd9f533bb84f7c8397e462355927aafe7d9fc38ab70",
+      "k4_sha256": "4b55f203deb0a3f45f3d13b08c431d6b458a0f03b61f9a07dbafccd0f772b452",
+      "cegar_s": 493.979,
+      "time_s": 1606.224
+    },
+    {
+      "job_id": "Theta_2_8_10_c52_u100_w100_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 52,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66447,
+      "learned_4k2_count": 20835,
+      "total_clauses": 155230,
+      "cegar_iters": 330,
+      "proof_mode": "static",
+      "raw_total_steps": 1311667,
+      "raw_core_steps": 626234,
+      "raw_orig_core": 106540,
+      "core_replay_steps": 612100,
+      "core_replay_orig_core": 110055,
+      "core_drat_bytes": 173930732,
+      "cnf_sha256": "9f47021096033da287a68875968e083d679e2e1df90b4d598785e401404afeff",
+      "raw_drat_sha256": "1085127a0e42a5a16beac26eb06bc37f92db9e0ca7e0f24b80395f8648216a5e",
+      "core_drat_sha256": "0d0fd458af5a1decf56ce02eda9843053351d2fba7b6f98d1c882f4c59301cff",
+      "p32_sha256": "d8b4b320411fea56999e7fe6081ec4df5aa8191881ae864a70c2b1dd9712bbcf",
+      "k4_sha256": "0bf1d512bc5d31adee994804eac9f217f2f9e0c9c7285956c46653a80d6cb9e8",
+      "cegar_s": 340.421,
+      "time_s": 937.289
+    },
+    {
+      "job_id": "Theta_2_8_10_c53_u100_w100_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 53,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68505,
+      "learned_4k2_count": 22709,
+      "total_clauses": 159162,
+      "cegar_iters": 359,
+      "proof_mode": "static",
+      "raw_total_steps": 1924258,
+      "raw_core_steps": 823072,
+      "raw_orig_core": 113291,
+      "core_replay_steps": 798438,
+      "core_replay_orig_core": 117087,
+      "core_drat_bytes": 228342027,
+      "cnf_sha256": "5a4a1df60edfe3cee097f057e5c1fe0e80e5a39e9d2005ac91f70673f5f40663",
+      "raw_drat_sha256": "d7229559318ef127d1a0d5663138c6796a997ff829b644a7d1d95f4581a33b43",
+      "core_drat_sha256": "5692fff8c7c89902dbd68a73e9e541a72fb2bbb4d8ed97d989578f2b146bb851",
+      "p32_sha256": "68ebc104a476f782537e0b3005c421bc3e7eaa060339ecc7bf94722216a9229c",
+      "k4_sha256": "8c219daee5bf1c83af13c1d89ff031fc1d49bf5d4ea8e21809414f638fd45a3a",
+      "cegar_s": 380.748,
+      "time_s": 1154.751
+    },
+    {
+      "job_id": "Theta_2_8_10_c54_u100_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 54,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65588,
+      "learned_4k2_count": 20680,
+      "total_clauses": 154216,
+      "cegar_iters": 324,
+      "proof_mode": "static",
+      "raw_total_steps": 1004875,
+      "raw_core_steps": 508375,
+      "raw_orig_core": 105104,
+      "core_replay_steps": 493174,
+      "core_replay_orig_core": 108381,
+      "core_drat_bytes": 139302829,
+      "cnf_sha256": "895cb8677b67c0d9cb98911de953cbfa09875e6b00e491236c0323918f1180b3",
+      "raw_drat_sha256": "1919c14197976b7efc7446a242d3b6322b4db0d82df72eedca59faa4c2c40c56",
+      "core_drat_sha256": "f65e50e6cb1fad45b603a553880c2bb5cda776bcd43bf4fd7b66c376b7274e10",
+      "p32_sha256": "1aecf981d436911453f679ded11562b4c96de274eaa1b1300de92ae0e26a9014",
+      "k4_sha256": "717651b793bbf897cba852e439f9f5bd5cd7ab1d54d1d00053b2719840aecb49",
+      "cegar_s": 243.438,
+      "time_s": 669.493
+    },
+    {
+      "job_id": "Theta_2_8_10_c55_u100_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 55,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 66882,
+      "learned_4k2_count": 21533,
+      "total_clauses": 156363,
+      "cegar_iters": 340,
+      "proof_mode": "static",
+      "raw_total_steps": 1114650,
+      "raw_core_steps": 625154,
+      "raw_orig_core": 110014,
+      "core_replay_steps": 611451,
+      "core_replay_orig_core": 113544,
+      "core_drat_bytes": 188173035,
+      "cnf_sha256": "d9a14ab8cc6ee128e16720de2f19e01d385d4d4d9434b5eff0f3b4c104eccb4f",
+      "raw_drat_sha256": "1370295e09cdee6ae1d60685df47a115a0cf9f1356ec48119ab926010372876b",
+      "core_drat_sha256": "ab1cb42a6992cb216c9fbe4a9784afee4cfd56407a2d7ef953271954125b4b06",
+      "p32_sha256": "f4d759fd99ee7e5db1378c69e23b49114729135f69cbfac5d72f0d820ff3c6a1",
+      "k4_sha256": "e6f8abeebb71c2936059b479b2b189528c3729c07b9ba2b86997437f701362dd",
+      "cegar_s": 305.426,
+      "time_s": 834.254
+    },
+    {
+      "job_id": "Theta_2_8_10_c56_u100_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 56,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 64746,
+      "learned_4k2_count": 20413,
+      "total_clauses": 153107,
+      "cegar_iters": 319,
+      "proof_mode": "static",
+      "raw_total_steps": 1572829,
+      "raw_core_steps": 770070,
+      "raw_orig_core": 108933,
+      "core_replay_steps": 753220,
+      "core_replay_orig_core": 112434,
+      "core_drat_bytes": 210722110,
+      "cnf_sha256": "6ba2275f3bdbe2977e39482ee13149bef350d21c668749b9ef5be81bea97ced1",
+      "raw_drat_sha256": "40f8c1f91e3fa0c9e61c88dd53f21f12c7d8feced48057da61e747f25aaf9031",
+      "core_drat_sha256": "de5838654cd560d4f70cf9872edc710427ac943669a03ec1cd6617740db8e65b",
+      "p32_sha256": "97f6e21172a6b7875ffe50170527470b316e68e7e1d6995cfd819fa4c071296e",
+      "k4_sha256": "75c0e0c01617153d1fc545209de8897bae0bc7ba844ad5002f1083e36a977347",
+      "cegar_s": 293.009,
+      "time_s": 956.105
+    },
+    {
+      "job_id": "Theta_2_8_10_c57_u100_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 57,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67100,
+      "learned_4k2_count": 21096,
+      "total_clauses": 156144,
+      "cegar_iters": 331,
+      "proof_mode": "static",
+      "raw_total_steps": 1978319,
+      "raw_core_steps": 926410,
+      "raw_orig_core": 112820,
+      "core_replay_steps": 904380,
+      "core_replay_orig_core": 116980,
+      "core_drat_bytes": 242256702,
+      "cnf_sha256": "aa482cd402be735439b207ebfc43b4890bb63822eb3d58e92907a5dd1c5a4c05",
+      "raw_drat_sha256": "08a319d5ba812143820e975c79b932ef199785046557ad42d0fd705a2e6d8922",
+      "core_drat_sha256": "7fbbc5c254e5a4475b47c0a956cad2268cc577a2fcd04f2109ee89ce919f2f59",
+      "p32_sha256": "ac757674e3cb8be0698f580057fbda126ca5dcc3e11c692576b6104c62db70e6",
+      "k4_sha256": "6374516f2c3d3c2cd3399c36b1b4c2136f0044050797b58cac1bf0c4a2652e1c",
+      "cegar_s": 404.825,
+      "time_s": 1330.711
+    },
+    {
+      "job_id": "Theta_2_8_10_c58_u100_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 58,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65225,
+      "learned_4k2_count": 20760,
+      "total_clauses": 153933,
+      "cegar_iters": 326,
+      "proof_mode": "static",
+      "raw_total_steps": 1256333,
+      "raw_core_steps": 629519,
+      "raw_orig_core": 104888,
+      "core_replay_steps": 615225,
+      "core_replay_orig_core": 108225,
+      "core_drat_bytes": 166216718,
+      "cnf_sha256": "c1ff06f49fce71425d083f1c94aabf484e0ba09f6860571727fe1bf9104122da",
+      "raw_drat_sha256": "47a23dcf0f1ec4c85832b009bdeac643d051689baf547e2b44022fc42e04f195",
+      "core_drat_sha256": "30ce553e1030fb5e0fe47fe688c7ec89cd504bc020d263350e44e5bb1417ddb8",
+      "p32_sha256": "431ead134db98de6bf5b2d68049de71b67e6976576689637320b4a6ac6895389",
+      "k4_sha256": "ca7815696d2fc5abdd2d5c50d2a7fb2933c9322ddb48b73fb88af0a601d3a5ed",
+      "cegar_s": 232.823,
+      "time_s": 710.214
+    },
+    {
+      "job_id": "Theta_2_8_10_c59_u100_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 59,
+        "u": [
+          1,
+          0,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 68230,
+      "learned_4k2_count": 22578,
+      "total_clauses": 158756,
+      "cegar_iters": 359,
+      "proof_mode": "static",
+      "raw_total_steps": 1836475,
+      "raw_core_steps": 815220,
+      "raw_orig_core": 113624,
+      "core_replay_steps": 786589,
+      "core_replay_orig_core": 117172,
+      "core_drat_bytes": 214967083,
+      "cnf_sha256": "6ac5cab79bcfffc4e6a0725790ddb8bdd80c19c9ce8b9c68fc90893cc9aec5b1",
+      "raw_drat_sha256": "e7597f4d88bbf1aef48cb2413798b4189f369bcfcd8e5ed54a8672244b3af8f0",
+      "core_drat_sha256": "58f41483ac296524321be0f0be72a8f4b35cedf9a4efc6e99de2916a29eb519d",
+      "p32_sha256": "3db666539c201f541c213c31dc0c138da534d39c301a3ffa8a647636438e174d",
+      "k4_sha256": "789d4a532ca74ab08ba0e1d7666acad3eb3e1af3020b4fa8cf36a15f4c53f35c",
+      "cegar_s": 296.415,
+      "time_s": 1134.392
+    },
+    {
+      "job_id": "Theta_2_8_10_c60_u101_w101_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 60,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 53517,
+      "learned_4k2_count": 15104,
+      "total_clauses": 136569,
+      "cegar_iters": 236,
+      "proof_mode": "static",
+      "raw_total_steps": 777547,
+      "raw_core_steps": 326138,
+      "raw_orig_core": 89576,
+      "core_replay_steps": 315238,
+      "core_replay_orig_core": 92543,
+      "core_drat_bytes": 81763495,
+      "cnf_sha256": "a95cfa904ca4d3814889a8b4630b7e2dcee72ded5c7378ac69fba7a617c299ad",
+      "raw_drat_sha256": "83fdc259a9a31d415117c9ac75fcbebae84ee143d3de653fe42a1877300af334",
+      "core_drat_sha256": "d2679013d6b109c2518319964d7f66c6db9fe662e1775adcf4d5260d92ab2150",
+      "p32_sha256": "1e1b8b036a5f1577ce029abd87f9166b485fb238eef060ee67ba7d99454dee64",
+      "k4_sha256": "ba68d8ce44e3dc317defa7ec2dec2a7e6ac00c581c90c8cb2afda9045e5af1ac",
+      "cegar_s": 127.693,
+      "time_s": 349.833
+    },
+    {
+      "job_id": "Theta_2_8_10_c61_u101_w101_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 61,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          0,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 65898,
+      "learned_4k2_count": 21201,
+      "total_clauses": 155047,
+      "cegar_iters": 335,
+      "proof_mode": "static",
+      "raw_total_steps": 1164815,
+      "raw_core_steps": 589451,
+      "raw_orig_core": 108445,
+      "core_replay_steps": 576619,
+      "core_replay_orig_core": 111989,
+      "core_drat_bytes": 181604249,
+      "cnf_sha256": "c366952abacb74d45d55ee1d753b0356f77a43e8a6f1b0c9f93eb6cabfc88b79",
+      "raw_drat_sha256": "3379685676ebf86a3cf5c1d3d2663cb87c62a69f705525eede1940dc12b1a5a4",
+      "core_drat_sha256": "f1e0d733b5fa6a7202b2c6b851c06ea2dd3e876e625bcae9deda05106b2c43bd",
+      "p32_sha256": "49c87d3d76d649c7ea67e38bf2d60355fffa614a7b440b0715eac3402c3b123b",
+      "k4_sha256": "0e138dd1557f81beb44c62ca1333086631d90e6c446d97d12d9f3c7024ae2cc8",
+      "cegar_s": 257.867,
+      "time_s": 800.805
+    },
+    {
+      "job_id": "Theta_2_8_10_c62_u101_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 62,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 57449,
+      "learned_4k2_count": 16439,
+      "total_clauses": 141836,
+      "cegar_iters": 258,
+      "proof_mode": "static",
+      "raw_total_steps": 835296,
+      "raw_core_steps": 379800,
+      "raw_orig_core": 92546,
+      "core_replay_steps": 370026,
+      "core_replay_orig_core": 95645,
+      "core_drat_bytes": 94880477,
+      "cnf_sha256": "12cdc0979e9f5e7a53e22035d73fa71d6193be3d4692ee1135a89c7f6f25c5ae",
+      "raw_drat_sha256": "8408b065d4fee10bc63e0ba6eaf7fd2e3cbaec74172c462e08e631f8653251b6",
+      "core_drat_sha256": "b8929efff28fa07fd90dea23462e2b1446ef4eaf398698ce94074f6440c25f9a",
+      "p32_sha256": "87375c36937eab7fb200b492829d496c0af45ed97a17b76c4be3ad2c047445e3",
+      "k4_sha256": "347a0198966b7a681a1c7e823a53045f2bb31d8352a2c836754d30b0695eabde",
+      "cegar_s": 149.083,
+      "time_s": 440.26
+    },
+    {
+      "job_id": "Theta_2_8_10_c63_u101_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 63,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 67878,
+      "learned_4k2_count": 22866,
+      "total_clauses": 158692,
+      "cegar_iters": 362,
+      "proof_mode": "static",
+      "raw_total_steps": 1512059,
+      "raw_core_steps": 660962,
+      "raw_orig_core": 108849,
+      "core_replay_steps": 645481,
+      "core_replay_orig_core": 112434,
+      "core_drat_bytes": 173366644,
+      "cnf_sha256": "bf4fc4f3881c53c5832af8c0ccfb46014cb675a0d310e38f6ac487c0de1b540d",
+      "raw_drat_sha256": "fb5a5d6584997eb5fefe91bc55c39c0a198f02227535ba16a4e5a94ae0bdb48f",
+      "core_drat_sha256": "f98f5588f9f5c28ad4185725bc7cef7591bc82725757ceca2dd30cf94002e133",
+      "p32_sha256": "c77998023d6615732cdd66cb5b37adcd1592336091f281276bdd34e2af843c84",
+      "k4_sha256": "ad5a695cc8158547c6dad514df62ad5a7db24dc22464ac9ed607673de3f1dcca",
+      "cegar_s": 343.593,
+      "time_s": 924.951
+    },
+    {
+      "job_id": "Theta_2_8_10_c64_u101_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 64,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 55911,
+      "learned_4k2_count": 16047,
+      "total_clauses": 139906,
+      "cegar_iters": 253,
+      "proof_mode": "static",
+      "raw_total_steps": 809459,
+      "raw_core_steps": 379044,
+      "raw_orig_core": 91776,
+      "core_replay_steps": 368924,
+      "core_replay_orig_core": 94745,
+      "core_drat_bytes": 89638730,
+      "cnf_sha256": "415aaef3f5a74d2e5b64e9151d583fcdca11a2db17c095ba7910e18171c2af91",
+      "raw_drat_sha256": "c3660485573fb8b7ae19c63055bbb09c8101c32caae9f306c819b2168ea065b2",
+      "core_drat_sha256": "e399ed76262bbf95fec8df1ab94023ee205b19b287bd58bdbed1c33889cf00cf",
+      "p32_sha256": "b9a276b79b3d1a949ba67dd266864e40ee5817a732916db4552fc2598c1aa6a7",
+      "k4_sha256": "ef79ebcba513c3114f2764ee7b71d67244d327649910c12a02dbfa968ad9a592",
+      "cegar_s": 162.089,
+      "time_s": 426.996
+    },
+    {
+      "job_id": "Theta_2_8_10_c65_u101_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 65,
+        "u": [
+          1,
+          0,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 64501,
+      "learned_4k2_count": 20778,
+      "total_clauses": 153227,
+      "cegar_iters": 326,
+      "proof_mode": "static",
+      "raw_total_steps": 1508757,
+      "raw_core_steps": 748932,
+      "raw_orig_core": 109098,
+      "core_replay_steps": 733088,
+      "core_replay_orig_core": 112771,
+      "core_drat_bytes": 204231081,
+      "cnf_sha256": "9cca4feedb56e511c8d6d61037e9e64b3ddd97b11deda6823ab1ad46a3f2d80d",
+      "raw_drat_sha256": "b5e80829017c2d87f390d7da34ee28f3c89cf54b90b57d082aee615beeada993",
+      "core_drat_sha256": "f47b857329f8e78129c8f8143907e750668d92a505f9aef980e45c03e936133c",
+      "p32_sha256": "bc02a8139877e9fcaa6ce93c11dc55a527327fd2f77a82c89fa50e3b7e3c0b1e",
+      "k4_sha256": "bb11acfffcf87561d27461f8aa4feabfd1ecd0e14969f804a4fd2086c26882e6",
+      "cegar_s": 320.311,
+      "time_s": 908.638
+    },
+    {
+      "job_id": "Theta_2_8_10_c66_u110_w110_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 66,
+        "u": [
+          1,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 56703,
+      "learned_4k2_count": 16072,
+      "total_clauses": 140723,
+      "cegar_iters": 253,
+      "proof_mode": "static",
+      "raw_total_steps": 1081385,
+      "raw_core_steps": 569683,
+      "raw_orig_core": 97770,
+      "core_replay_steps": 556499,
+      "core_replay_orig_core": 101376,
+      "core_drat_bytes": 154731485,
+      "cnf_sha256": "447d019b7aaf5c8b81b67e1965d5d6791dc6c0e1922e902155fe4d3a279a5115",
+      "raw_drat_sha256": "8325a8b835f23845ab25616c605555667b592753b91921b7c91748be0e9685a7",
+      "core_drat_sha256": "57f4df7cac1259ed2d5b465e80113e75a353c61a7b080b947aa53b296be964ff",
+      "p32_sha256": "16fe6afa5f61affdb1f3b3b15473c0432bcac4c90d285356935d3c0020d38386",
+      "k4_sha256": "1cbe34b4e4d6df13435c3898e49a0cbaf009c96055cc701b135f5cf3607648ae",
+      "cegar_s": 237.341,
+      "time_s": 671.528
+    },
+    {
+      "job_id": "Theta_2_8_10_c67_u110_w110_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 67,
+        "u": [
+          1,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          0
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 60574,
+      "learned_4k2_count": 17560,
+      "total_clauses": 146082,
+      "cegar_iters": 277,
+      "proof_mode": "static",
+      "raw_total_steps": 1425134,
+      "raw_core_steps": 745069,
+      "raw_orig_core": 104802,
+      "core_replay_steps": 727093,
+      "core_replay_orig_core": 107687,
+      "core_drat_bytes": 204580176,
+      "cnf_sha256": "f7d5ee426e8400853169e02b9d861d844b4268be074353e1792e2bec3cc08c14",
+      "raw_drat_sha256": "6d46c9af3c436c9412d983c2983eca97e8d19449daae02df3ea8a5fc0860052a",
+      "core_drat_sha256": "17343f8d85a644ec4061f2dbf1c77b476c65f3c4bc836530ea8a70e6608e8725",
+      "p32_sha256": "215b426c114cf8f5cae0d78f5fb0dda65d776891f78c2b6c1349d87bf1867ad7",
+      "k4_sha256": "b158ffaf9e949f7a299526483a2bc5d39188a768af304300b03d3dd1aca81044",
+      "cegar_s": 290.973,
+      "time_s": 829.396
+    },
+    {
+      "job_id": "Theta_2_8_10_c68_u110_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 68,
+        "u": [
+          1,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 55806,
+      "learned_4k2_count": 16092,
+      "total_clauses": 139846,
+      "cegar_iters": 254,
+      "proof_mode": "static",
+      "raw_total_steps": 1028274,
+      "raw_core_steps": 505975,
+      "raw_orig_core": 96094,
+      "core_replay_steps": 493259,
+      "core_replay_orig_core": 99655,
+      "core_drat_bytes": 140472081,
+      "cnf_sha256": "bf59eadb80d50bcced68c6fd4a5cedc604ac831e37e5b675fe03635664141286",
+      "raw_drat_sha256": "a4bfcf561ee4ea16b3c604f93d6625c8da8cb1e6bb8dcc8d476ce77f3f2ce51f",
+      "core_drat_sha256": "8dc190472da9442ee67b81a2f80d7850c132cce93868bd902351d92d44f77159",
+      "p32_sha256": "bce8f7c457a19d021132541fde484a005e2a117c4d48f0a285ce22f9a7022a6d",
+      "k4_sha256": "598eb9d008d393d244fb754965508f3ee1cfcbc372ea2b6635daa01f025d0dcc",
+      "cegar_s": 211.98,
+      "time_s": 589.411
+    },
+    {
+      "job_id": "Theta_2_8_10_c69_u110_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 69,
+        "u": [
+          1,
+          1,
+          0
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 59208,
+      "learned_4k2_count": 17252,
+      "total_clauses": 144408,
+      "cegar_iters": 271,
+      "proof_mode": "static",
+      "raw_total_steps": 1198121,
+      "raw_core_steps": 639968,
+      "raw_orig_core": 102083,
+      "core_replay_steps": 627752,
+      "core_replay_orig_core": 105379,
+      "core_drat_bytes": 174188070,
+      "cnf_sha256": "ed57d1ebb2d1284e8539d10c8efc98d3b51cbc5e95bf73c3c598b2f9f87343c2",
+      "raw_drat_sha256": "def8ce5883c144f9599006b7de0c885e84e4e174ef668b2393223bffb232ad86",
+      "core_drat_sha256": "f068c36f56c153d98621adb37cef2a651644aa541fac3aff0589ceab1bd27389",
+      "p32_sha256": "a333c43f67d1a6b71ac5a5a0d521f8e8072176c4ca141468cfe0fab982dcd4cc",
+      "k4_sha256": "668c173edaadd58b899eafceee64aac91cdefad183e70df8435aea70ff44a719",
+      "cegar_s": 264.879,
+      "time_s": 664.704
+    },
+    {
+      "job_id": "Theta_2_8_10_c70_u111_w111_x0",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 70,
+        "u": [
+          1,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 0
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 49048,
+      "learned_4k2_count": 13544,
+      "total_clauses": 130540,
+      "cegar_iters": 213,
+      "proof_mode": "static",
+      "raw_total_steps": 828463,
+      "raw_core_steps": 387502,
+      "raw_orig_core": 86834,
+      "core_replay_steps": 370537,
+      "core_replay_orig_core": 89854,
+      "core_drat_bytes": 98837311,
+      "cnf_sha256": "f38f3c5b7baa455fab79c024e9652da16293d419b08f3f508519b56a4b289cc0",
+      "raw_drat_sha256": "747d6af13a9cc677bba3bb3827de118a6627fa5bbd7c26b3a199356747b07ffb",
+      "core_drat_sha256": "2c02abdbc35ec7bcc56557053b0f1a594002ae1809d0e8555f858058593b609e",
+      "p32_sha256": "abefab6653178c2b5114226a38101fa117f35fc8b3baa2f3089efc805bab1a4b",
+      "k4_sha256": "42a0bebed1f264b64d50eec0dab77e8d7572f6b342a21a5115132eaba28c0ed8",
+      "cegar_s": 144.569,
+      "time_s": 384.166
+    },
+    {
+      "job_id": "Theta_2_8_10_c71_u111_w111_x1",
+      "graph_key": "theta_2_8_10",
+      "graph_name": "Theta(2,8,10)",
+      "spec": [
+        "Theta",
+        2,
+        8,
+        10
+      ],
+      "cube_info": {
+        "cid": 71,
+        "u": [
+          1,
+          1,
+          1
+        ],
+        "w": [
+          1,
+          1,
+          1
+        ],
+        "x": 1
+      },
+      "n": 19,
+      "m": 20,
+      "nvars": 2793,
+      "base_clauses": 67948,
+      "learned_p32_count": 58399,
+      "learned_4k2_count": 17252,
+      "total_clauses": 143599,
+      "cegar_iters": 271,
+      "proof_mode": "static",
+      "raw_total_steps": 1315250,
+      "raw_core_steps": 621833,
+      "raw_orig_core": 100474,
+      "core_replay_steps": 608279,
+      "core_replay_orig_core": 104159,
+      "core_drat_bytes": 174615553,
+      "cnf_sha256": "537674c3e4dd63fba9006b40f26b56cca8f3772bfd28e212333b897e4b5d5060",
+      "raw_drat_sha256": "918beb86d62d8eda5166631efc72330ea4e03e52da2c897e7867c1b13f193b0c",
+      "core_drat_sha256": "a19f36f4812bcf5aee9e8ee51f5ecbf77385c3608da4941faf54004ba3beaed3",
+      "p32_sha256": "7aea7cd058f4cdb219bf682434e56aff51638b4da6989bef3f18d4ff3da71e07",
+      "k4_sha256": "49a65afc69d76bde4760eeb2aefd0eef39d1230ee067af78d0ad6e743aa8c9d6",
+      "cegar_s": 227.721,
+      "time_s": 504.21
+    }
+  ]
+}
