@@ -87,3 +87,7 @@ All 384 external proof files are packaged into three store-only tarballs (`6,065
 6. **Local PDF rebuild** (Tectonic 0.17.0). Archive the TeX bundle as well as the binary for cross-platform comparison. Byte identity was tested within the reference macOS environment.
 
        SOURCE_DATE_EPOCH=1797379200 TZ=UTC tectonic --chatter default main.tex
+
+## AI-Assisted Research & Verification Disclosure
+
+This work was conducted by **Anders Houlberg** (Research Lead, Ainders Math Lab, Copenhagen, Denmark) using Ainders Math Lab's AI-assisted mathematical research and formal-verification workflow, covering literature analysis, search-heuristic engineering, formalization, code synthesis, and independent multi-model adversarial review. Every mathematical claim and certificate in this repository is independently machine-checked by formal proof kernels and/or deterministic external verifiers, and the human author takes full responsibility for the release.
